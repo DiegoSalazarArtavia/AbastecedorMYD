@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trazabilidad - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/trazabilidad.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Abastecedor MYD</h1>
+            <p>Trazabilidad y Control de Calidad</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="contabilidad.html">Contabilidad</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="pos.html">Punto de Venta</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="crm.html">Clientes</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="trazabilidad.html" class="active">Trazabilidad</a></li>
+                <li><a href="usuarios.html">Usuarios</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="backup.html">Backup</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+            <span>Control Calidad</span>
+            <button class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="module-container">
+        <h1 class="module-title">Trazabilidad y Control de Calidad</h1>
+        
+        <section id="trazabilidad-productos" class="trace-section">
+            <h2>🔍 Trazabilidad de Productos</h2>
+            
+            <div class="trace-card">
+                <div class="trace-search">
+                    <h3>Seguimiento de Producto</h3>
+                    <div class="search-box static-form">
+                        <input type="text" value="ARR-001" readonly>
+                        <div class="search-info">
+                            <p><strong>Producto:</strong> Arroz 95% grano entero (5kg)</p>
+                            <p><strong>Lote:</strong> LOTE-2024-12-001</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trace-results">
+                    <div class="product-trace-header">
+                        <h4>Información del Producto</h4>
+                        <div class="trace-info">
+                            <div class="info-item">
+                                <strong>Código:</strong>
+                                <span>ARR-001</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Lote:</strong>
+                                <span>LOTE-2024-12-001</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Fecha fabricación:</strong>
+                                <span>01/12/2024</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Fecha vencimiento:</strong>
+                                <span>01/06/2025</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Proveedor:</strong>
+                                <span>Distribuidora de Alimentos S.A.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline">
+                        <h5>Historial de Trazabilidad</h5>
+                        <div class="timeline-track">
+                            <div class="timeline-item">
+                                <div class="timeline-marker current"></div>
+                                <div class="timeline-content">
+                                    <h6>📦 En Inventario</h6>
+                                    <p><strong>Fecha:</strong> 15/12/2024</p>
+                                    <p><strong>Ubicación:</strong> Estante A-3</p>
+                                    <p><strong>Stock:</strong> 85 unidades</p>
+                                    <p><strong>Estado:</strong> Disponible para venta</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h6>✅ Inspección de Calidad</h6>
+                                    <p><strong>Fecha:</strong> 10/12/2024 14:30</p>
+                                    <p><strong>Inspector:</strong> Carlos López</p>
+                                    <p><strong>Resultado:</strong> Aprobado</p>
+                                    <p><strong>Notas:</strong> Grano entero, sin impurezas, empaque intacto</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h6>🚚 Recepción en Almacén</h6>
+                                    <p><strong>Fecha:</strong> 05/12/2024 10:15</p>
+                                    <p><strong>Cantidad:</strong> 100 unidades</p>
+                                    <p><strong>Responsable:</strong> Ana Gómez</p>
+                                    <p><strong>Condición:</strong> Empaques en buen estado</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h6>🏭 Fabricación</h6>
+                                    <p><strong>Fecha:</strong> 01/12/2024</p>
+                                    <p><strong>Proveedor:</strong> Molino Nacional S.A.</p>
+                                    <p><strong>Lote producción:</strong> #P-2024-1201</p>
+                                    <p><strong>Especificaciones:</strong> Arroz 95% grano entero</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trace-certificates">
+                        <h5>📄 Certificados Asociados</h5>
+                        <div class="certificates-list">
+                            <div class="certificate-item">
+                                <span class="cert-icon">📋</span>
+                                <div class="cert-details">
+                                    <strong>Certificado de Calidad</strong>
+                                    <p>#CERT-2024-0012 - Análisis grano completo</p>
+                                </div>
+                            </div>
+                            <div class="certificate-item">
+                                <span class="cert-icon">📋</span>
+                                <div class="cert-details">
+                                    <strong>Certificado Sanitario</strong>
+                                    <p>#SAN-2024-0085 - Ministerio de Salud</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="control-calidad" class="trace-section">
+            <h2>📋 Control de Calidad</h2>
+            
+            <div class="dual-column">
+                <div class="trace-card">
+                    <h3>Inspecciones de Calidad</h3>
+                    
+                    <div class="inspection-controls">
+                        <div class="inspection-stats">
+                            <div class="stat-item">
+                                <strong>Inspecciones hoy:</strong>
+                                <span>3</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Aprobadas:</strong>
+                                <span>3</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Rechazadas:</strong>
+                                <span>0</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="inspection-list">
+                        <div class="inspection-item success">
+                            <div class="inspection-header">
+                                <div class="inspection-icon">✅</div>
+                                <div class="inspection-title">
+                                    <h5>Arroz 95% - Lote #2024-12-001</h5>
+                                    <p><strong>Producto:</strong> Alimento básico</p>
+                                </div>
+                            </div>
+                            <div class="inspection-details">
+                                <p><strong>Fecha:</strong> 15/12/2024 10:30</p>
+                                <p><strong>Inspector:</strong> Carlos López</p>
+                                <p><strong>Resultado:</strong> 95/100 puntos</p>
+                                <p><strong>Observaciones:</strong> Grano completo, sin insectos, empaque sellado</p>
+                            </div>
+                        </div>
+                        
+                        <div class="inspection-item success">
+                            <div class="inspection-header">
+                                <div class="inspection-icon">✅</div>
+                                <div class="inspection-title">
+                                    <h5>Aceite vegetal - Lote #2024-12-045</h5>
+                                    <p><strong>Producto:</strong> Alimento procesado</p>
+                                </div>
+                            </div>
+                            <div class="inspection-details">
+                                <p><strong>Fecha:</strong> 15/12/2024 09:15</p>
+                                <p><strong>Inspector:</strong> Ana Gómez</p>
+                                <p><strong>Resultado:</strong> 92/100 puntos</p>
+                                <p><strong>Observaciones:</strong> Sin sedimentos, color uniforme, botella intacta</p>
+                            </div>
+                        </div>
+                        
+                        <div class="inspection-item pending">
+                            <div class="inspection-header">
+                                <div class="inspection-icon">⏳</div>
+                                <div class="inspection-title">
+                                    <h5>Yogurt natural - Lote #2024-12-018</h5>
+                                    <p><strong>Producto:</strong> Lácteo perecedero</p>
+                                </div>
+                            </div>
+                            <div class="inspection-details">
+                                <p><strong>Programada:</strong> 16/12/2024 08:00</p>
+                                <p><strong>Inspector asignado:</strong> Carlos López</p>
+                                <p><strong>Tipo:</strong> Verificación fecha caducidad</p>
+                            </div>
+                            <div class="inspection-actions">
+                                <div class="btn-warning static-form">
+                                    Programar Inspección
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trace-card warning-card">
+                    <h3>⚠️ No Conformidades</h3>
+                    
+                    <div class="non-conformity-list">
+                        <div class="nc-item critical">
+                            <div class="nc-header">
+                                <h5>NC-2024-0015</h5>
+                                <span class="nc-severity critical">Crítica</span>
+                            </div>
+                            <div class="nc-details">
+                                <p><strong>Producto:</strong> Leche UHT (1L)</p>
+                                <p><strong>Lote:</strong> #2024-12-020</p>
+                                <p><strong>Descripción:</strong> 5 unidades con abultamiento de empaque</p>
+                                <p><strong>Acción:</strong> Retiro inmediato, notificación a proveedor</p>
+                            </div>
+                            <div class="nc-status">
+                                <span class="status-tag danger">En investigación</span>
+                            </div>
+                        </div>
+                        
+                        <div class="nc-item">
+                            <div class="nc-header">
+                                <h5>NC-2024-0014</h5>
+                                <span class="nc-severity medium">Media</span>
+                            </div>
+                            <div class="nc-details">
+                                <p><strong>Producto:</strong> Frijoles negros (1kg)</p>
+                                <p><strong>Lote:</strong> #2024-12-015</p>
+                                <p><strong>Descripción:</strong> Empaques dañados en transporte</p>
+                                <p><strong>Acción:</strong> Reempaque, descuento 10%</p>
+                            </div>
+                            <div class="nc-status">
+                                <span class="status-tag success">Resuelto</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="nc-summary">
+                        <h5>Resumen No Conformidades</h5>
+                        <div class="summary-grid">
+                            <div class="summary-item">
+                                <strong>Este mes:</strong>
+                                <span>4</span>
+                            </div>
+                            <div class="summary-item">
+                                <strong>Críticas:</strong>
+                                <span>1</span>
+                            </div>
+                            <div class="summary-item">
+                                <strong>Resueltas:</strong>
+                                <span>3</span>
+                            </div>
+                            <div class="summary-item">
+                                <strong>Tiempo promedio:</strong>
+                                <span>2.5 días</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Trazabilidad y Calidad &copy; 2024</p>
+        <p class="footer-info">Inspecciones hoy: 3 | Auditorías activas: 1 | Tasa de defectos: 1.2%</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

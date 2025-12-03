@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/delivery.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de Delivery</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <h1 class="module-title">Servicio de Delivery Local</h1>
+        
+        <section id="pedidos-pendientes" class="delivery-section">
+            <h2>🚚 Pedidos para Entregar</h2>
+            
+            <div class="delivery-card">
+                <div class="orders-grid">
+                    <div class="order-card pending">
+                        <div class="order-header">
+                            <h4>Pedido #001245</h4>
+                            <span class="order-status pending">Pendiente</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Cliente:</strong> Restaurante "El Sazón"</p>
+                            <p><strong>Dirección:</strong> Calle 5, Ave 2, Centro</p>
+                            <p><strong>Teléfono:</strong> 2222-8888</p>
+                            <p><strong>Productos:</strong> 15 items (alimentos)</p>
+                            <p><strong>Total:</strong> ₡ 85,450</p>
+                        </div>
+                        <div class="order-actions">
+                            <div class="btn-primary static-form">
+                                📦 PREPARAR PEDIDO
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-card prepared">
+                        <div class="order-header">
+                            <h4>Pedido #001244</h4>
+                            <span class="order-status prepared">Listo</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Cliente:</strong> Pulpería "La Esquina"</p>
+                            <p><strong>Dirección:</strong> Barrio Los Ángeles, 300m este</p>
+                            <p><strong>Teléfono:</strong> 8888-9999</p>
+                            <p><strong>Productos:</strong> 25 items (víveres)</p>
+                            <p><strong>Total:</strong> ₡ 124,800</p>
+                        </div>
+                        <div class="order-actions">
+                            <div class="btn-success static-form">
+                                🚚 INICIAR ENTREGA
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-card delivering">
+                        <div class="order-header">
+                            <h4>Pedido #001243</h4>
+                            <span class="order-status delivering">En ruta</span>
+                        </div>
+                        <div class="order-details">
+                            <p><strong>Cliente:</strong> Constructor Carlos Rojas</p>
+                            <p><strong>Dirección:</strong> Urbanización Montecarlo</p>
+                            <p><strong>Teléfono:</strong> 7777-5555</p>
+                            <p><strong>Productos:</strong> 8 items (herramientas)</p>
+                            <p><strong>Total:</strong> ₡ 45,000</p>
+                            <p><strong>Repartidor:</strong> Juan Pérez</p>
+                        </div>
+                        <div class="order-actions">
+                            <div class="btn-warning static-form">
+                                📍 EN CAMINO (15 min)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="zonas-entrega" class="delivery-section">
+            <h2>📍 Zonas de Entrega</h2>
+            
+            <div class="delivery-card">
+                <div class="zones-grid">
+                    <div class="zone-card">
+                        <div class="zone-header">
+                            <h4>Zona Centro</h4>
+                            <span class="zone-tag popular">Más frecuente</span>
+                        </div>
+                        <div class="zone-details">
+                            <p><strong>Radio:</strong> 2 km alrededor del local</p>
+                            <p><strong>Tarifa:</strong> ₡ 1,500</p>
+                            <p><strong>Tiempo estimado:</strong> 15-30 min</p>
+                            <p><strong>Clientes activos:</strong> 45</p>
+                        </div>
+                        <div class="zone-orders">
+                            <span class="order-count">3 pedidos hoy</span>
+                        </div>
+                    </div>
+                    
+                    <div class="zone-card">
+                        <div class="zone-header">
+                            <h4>Zona Norte</h4>
+                        </div>
+                        <div class="zone-details">
+                            <p><strong>Radio:</strong> 3-5 km del local</p>
+                            <p><strong>Tarifa:</strong> ₡ 2,500</p>
+                            <p><strong>Tiempo estimado:</strong> 30-45 min</p>
+                            <p><strong>Clientes activos:</strong> 22</p>
+                        </div>
+                        <div class="zone-orders">
+                            <span class="order-count">2 pedidos hoy</span>
+                        </div>
+                    </div>
+                    
+                    <div class="zone-card">
+                        <div class="zone-header">
+                            <h4>Zona Sur</h4>
+                        </div>
+                        <div class="zone-details">
+                            <p><strong>Radio:</strong> 4-6 km del local</p>
+                            <p><strong>Tarifa:</strong> ₡ 3,000</p>
+                            <p><strong>Tiempo estimado:</strong> 45-60 min</p>
+                            <p><strong>Clientes activos:</strong> 18</p>
+                        </div>
+                        <div class="zone-orders">
+                            <span class="order-count">1 pedido hoy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="delivery-policy info-box">
+                    <h4>📋 Política de Delivery</h4>
+                    <ul>
+                        <li>Mínimo de compra: ₡ 15,000 para delivery gratuito</li>
+                        <li>Horario: 8:00 AM - 6:00 PM (Lunes a Sábado)</li>
+                        <li>Pago: Efectivo, tarjeta o Sinpe al recibir</li>
+                        <li>Cancelaciones: Hasta 1 hora antes de la entrega</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="repartidores" class="delivery-section">
+            <h2>👷 Repartidores</h2>
+            
+            <div class="delivery-card">
+                <div class="delivery-team">
+                    <div class="driver-card active">
+                        <div class="driver-avatar">
+                            <span>🚴‍♂️</span>
+                        </div>
+                        <div class="driver-info">
+                            <h4>Juan Pérez</h4>
+                            <p class="driver-status active">• Disponible</p>
+                            <p class="driver-detail">📱 8888-8888</p>
+                            <p class="driver-detail">🏍️ Motocicleta</p>
+                        </div>
+                        <div class="driver-stats">
+                            <div class="stat-item">
+                                <strong>Hoy</strong>
+                                <span>3 entregas</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Mes</strong>
+                                <span>45 entregas</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="driver-card busy">
+                        <div class="driver-avatar">
+                            <span>🚗</span>
+                        </div>
+                        <div class="driver-info">
+                            <h4>María Rodríguez</h4>
+                            <p class="driver-status busy">• En entrega</p>
+                            <p class="driver-detail">📱 7777-7777</p>
+                            <p class="driver-detail">🚗 Automóvil</p>
+                            <p class="driver-detail">📍 Pedido #001243</p>
+                        </div>
+                        <div class="driver-stats">
+                            <div class="stat-item">
+                                <strong>Hoy</strong>
+                                <span>2 entregas</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Mes</strong>
+                                <span>38 entregas</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="driver-card off">
+                        <div class="driver-avatar">
+                            <span>🚲</span>
+                        </div>
+                        <div class="driver-info">
+                            <h4>Carlos López</h4>
+                            <p class="driver-status off">• Fuera de servicio</p>
+                            <p class="driver-detail">📱 6666-6666</p>
+                            <p class="driver-detail">🚲 Bicicleta</p>
+                            <p class="driver-detail">🩺 Permiso médico</p>
+                        </div>
+                        <div class="driver-stats">
+                            <div class="stat-item">
+                                <strong>Hoy</strong>
+                                <span>0 entregas</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Mes</strong>
+                                <span>28 entregas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="seguimiento-pedidos" class="delivery-section">
+            <h2>📱 Seguimiento en Tiempo Real</h2>
+            
+            <div class="delivery-card">
+                <div class="tracking-header">
+                    <h3>Seguimiento de Pedidos Activos</h3>
+                    <span class="badge">Actualizado: 14:30</span>
+                </div>
+                
+                <div class="tracking-container">
+                    <div class="tracking-map">
+                        <div class="map-placeholder">
+                            <div class="map-point store">
+                                <span>🏪</span>
+                                <p>Abastecedor MYD</p>
+                            </div>
+                            <div class="map-point driver">
+                                <span>🏍️</span>
+                                <p>Juan Pérez</p>
+                                <p class="location">Calle Central, 500m</p>
+                            </div>
+                            <div class="map-point destination">
+                                <span>📍</span>
+                                <p>Cliente</p>
+                                <p class="location">Restaurante "El Sazón"</p>
+                            </div>
+                            <div class="route-line"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-details">
+                        <div class="tracking-order">
+                            <h4>Pedido #001243</h4>
+                            <div class="order-progress">
+                                <div class="progress-steps">
+                                    <div class="step completed">
+                                        <span class="step-icon">✅</span>
+                                        <span class="step-label">Recibido</span>
+                                        <span class="step-time">13:00</span>
+                                    </div>
+                                    <div class="step completed">
+                                        <span class="step-icon">✅</span>
+                                        <span class="step-label">Preparado</span>
+                                        <span class="step-time">13:30</span>
+                                    </div>
+                                    <div class="step active">
+                                        <span class="step-icon">🚚</span>
+                                        <span class="step-label">En camino</span>
+                                        <span class="step-time">14:00</span>
+                                    </div>
+                                    <div class="step pending">
+                                        <span class="step-icon">📦</span>
+                                        <span class="step-label">Entregado</span>
+                                        <span class="step-time">Estimado: 14:45</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="order-estimate">
+                                <div class="estimate-item">
+                                    <strong>Tiempo estimado:</strong>
+                                    <span class="estimate-value">15 minutos</span>
+                                </div>
+                                <div class="estimate-item">
+                                    <strong>Distancia restante:</strong>
+                                    <span class="estimate-value">1.2 km</span>
+                                </div>
+                                <div class="estimate-item">
+                                    <strong>Repartidor:</strong>
+                                    <span class="estimate-value">Juan Pérez</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tracking-notifications">
+                    <div class="notification-item">
+                        <span class="notification-icon">📱</span>
+                        <div class="notification-content">
+                            <p><strong>SMS automático</strong> enviado al cliente con enlace de seguimiento</p>
+                            <p class="notification-time">14:15 - Cliente notificado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Gestión &copy; 2024</p>
+        <p class="footer-info">Pedidos hoy: 6 | Entregas completadas: 3 | Repartidores activos: 2</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

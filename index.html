@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Abastecedor MYD</h1>
+            <p>Sistema de Gestión Integral</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="contabilidad.html">Contabilidad</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="pos.html">Punto de Venta</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="crm.html">Clientes</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+            <span>Administrador</span>
+            <button class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="welcome-section">
+            <div class="welcome-card">
+                <h1>🏪 Bienvenido al Abastecedor MYD</h1>
+                <p>Panel de control del negocio - <strong>15 de Diciembre 2024</strong></p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>📊 Resumen del Día</h2>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>💰 Ventas Hoy</h3>
+                        <span class="card-icon">📈</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric-value">₡ 203,380</div>
+                        <div class="metric-detail">
+                            <span class="trend-up">+12% vs ayer</span>
+                        </div>
+                        <div class="metric-breakdown">
+                            <div class="breakdown-item">
+                                <span class="label">Efectivo:</span>
+                                <span class="value">₡ 125,450</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="label">Tarjeta:</span>
+                                <span class="value">₡ 45,780</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="label">Sinpe:</span>
+                                <span class="value">₡ 32,150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>📦 Inventario</h3>
+                        <span class="card-icon">📊</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric-value">130 productos</div>
+                        <div class="metric-detail">
+                            <span class="trend-neutral">Valor: ₡6.4M</span>
+                        </div>
+                        <div class="inventory-alerts">
+                            <div class="alert-item warning">
+                                <span class="alert-icon">⚠️</span>
+                                <span>6 productos con stock bajo</span>
+                            </div>
+                            <div class="alert-item danger">
+                                <span class="alert-icon">🚨</span>
+                                <span>2 productos por vencer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>👥 Clientes</h3>
+                        <span class="card-icon">👤</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric-value">45 hoy</div>
+                        <div class="metric-detail">
+                            <span class="trend-up">+8% vs ayer</span>
+                        </div>
+                        <div class="client-stats">
+                            <div class="stat-item">
+                                <span class="label">Ticket promedio:</span>
+                                <span class="value">₡ 4,520</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="label">Clientes nuevos:</span>
+                                <span class="value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="label">Créditos activos:</span>
+                                <span class="value">2</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>🚚 Delivery</h3>
+                        <span class="card-icon">📦</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric-value">6 pedidos</div>
+                        <div class="metric-detail">
+                            <span>3 entregados, 2 en camino, 1 pendiente</span>
+                        </div>
+                        <div class="delivery-status">
+                            <div class="status-item">
+                                <span class="status-dot delivered"></span>
+                                <span>Entregados: 3</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-dot delivering"></span>
+                                <span>En camino: 2</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-dot pending"></span>
+                                <span>Pendientes: 1</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-actions">
+            <h2>⚡ Acciones Rápidas</h2>
+            <div class="action-buttons">
+                <a href="pos.html" class="action-btn">
+                    <span class="action-icon">💰</span>
+                    <div class="action-content">
+                        <p class="action-title">Nueva Venta</p>
+                        <p class="action-desc">Punto de venta</p>
+                    </div>
+                </a>
+                
+                <a href="inventario.html#stock-bajo" class="action-btn">
+                    <span class="action-icon">📦</span>
+                    <div class="action-content">
+                        <p class="action-title">Reabastecer</p>
+                        <p class="action-desc">6 productos bajos</p>
+                    </div>
+                </a>
+                
+                <a href="contabilidad.html#cierre-caja" class="action-btn">
+                    <span class="action-icon">📋</span>
+                    <div class="action-content">
+                        <p class="action-title">Cerrar Caja</p>
+                        <p class="action-desc">Fin del día</p>
+                    </div>
+                </a>
+                
+                <a href="proveedores.html" class="action-btn">
+                    <span class="action-icon">🚚</span>
+                    <div class="action-content">
+                        <p class="action-title">Pedido Proveedor</p>
+                        <p class="action-desc">Sugerido: ₡280K</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="recent-activity">
+            <h2>📝 Actividad Reciente</h2>
+            <div class="activity-timeline">
+                <div class="activity-item">
+                    <div class="activity-time">14:30</div>
+                    <div class="activity-icon success">💰</div>
+                    <div class="activity-content">
+                        <p><strong>Venta #001245</strong> - Restaurante "El Sazón"</p>
+                        <p>₡ 85,450 - Alimentos básicos</p>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-time">13:45</div>
+                    <div class="activity-icon warning">⚠️</div>
+                    <div class="activity-content">
+                        <p><strong>Alerta Stock Bajo</strong></p>
+                        <p>Aceite vegetal: 3 unidades (mín: 15)</p>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-time">12:30</div>
+                    <div class="activity-icon">🚚</div>
+                    <div class="activity-content">
+                        <p><strong>Entrega completada</strong></p>
+                        <p>Pedido #001243 - Constructor Carlos Rojas</p>
+                    </div>
+                </div>
+                
+                <div class="activity-item">
+                    <div class="activity-time">11:15</div>
+                    <div class="activity-icon">👤</div>
+                    <div class="activity-content">
+                        <p><strong>Cliente nuevo registrado</strong></p>
+                        <p>Panadería "El Trigal" - Sector industrial</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="business-insights">
+            <h2>💡 Perspectivas del Negocio</h2>
+            
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-header">
+                        <h3>📈 Tendencia de Ventas</h3>
+                        <span class="insight-tag positive">+15%</span>
+                    </div>
+                    <div class="insight-content">
+                        <div class="chart-visual">
+                            <div class="month-trend">
+                                <div class="bar" style="height: 60%;"></div>
+                                <span class="month">Sep</span>
+                            </div>
+                            <div class="month-trend">
+                                <div class="bar" style="height: 70%;"></div>
+                                <span class="month">Oct</span>
+                            </div>
+                            <div class="month-trend">
+                                <div class="bar" style="height: 85%;"></div>
+                                <span class="month">Nov</span>
+                            </div>
+                            <div class="month-trend current">
+                                <div class="bar" style="height: 100%;"></div>
+                                <span class="month">Dic</span>
+                            </div>
+                        </div>
+                        <div class="insight-detail">
+                            <p><strong>Diciembre proyectado:</strong> ₡3.2M</p>
+                            <p>Mejor mes del año</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-header">
+                        <h3>🏆 Productos Estrella</h3>
+                        <span class="insight-tag">Top 3</span>
+                    </div>
+                    <div class="insight-content">
+                        <div class="top-products-list">
+                            <div class="top-product">
+                                <span class="rank">1</span>
+                                <div class="product-info">
+                                    <strong>Arroz 95% (5kg)</strong>
+                                    <p>245 unidades/mes</p>
+                                </div>
+                                <span class="product-sales">₡796K</span>
+                            </div>
+                            <div class="top-product">
+                                <span class="rank">2</span>
+                                <div class="product-info">
+                                    <strong>Martillo 16oz</strong>
+                                    <p>42 unidades/mes</p>
+                                </div>
+                                <span class="product-sales">₡357K</span>
+                            </div>
+                            <div class="top-product">
+                                <span class="rank">3</span>
+                                <div class="product-info">
+                                    <strong>Tubo PVC 1/2"</strong>
+                                    <p>38 unidades/mes</p>
+                                </div>
+                                <span class="product-sales">₡160K</span>
+                            </div>
+                        </div>
+                        <div class="insight-detail">
+                            <p><strong>Generan el 35%</strong> de los ingresos</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-header">
+                        <h3>📅 Próximas Acciones</h3>
+                        <span class="insight-tag warning">Pendientes</span>
+                    </div>
+                    <div class="insight-content">
+                        <div class="action-list">
+                            <div class="action-item urgent">
+                                <span class="action-icon">🔥</span>
+                                <div class="action-details">
+                                    <p><strong>Productos por vencer</strong></p>
+                                    <p>Yogurt (15 unidades) - 3 días</p>
+                                </div>
+                            </div>
+                            <div class="action-item">
+                                <span class="action-icon">📞</span>
+                                <div class="action-details">
+                                    <p><strong>Llamar proveedor</strong></p>
+                                    <p>Aceite vegetal - stock crítico</p>
+                                </div>
+                            </div>
+                            <div class="action-item">
+                                <span class="action-icon">📋</span>
+                                <div class="action-details">
+                                    <p><strong>Declaración IVA</strong></p>
+                                    <p>Vence: 15 Enero 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Gestión Integral &copy; 2024</p>
+        <p class="footer-info">Hoy: 45 clientes | Ventas: ₡203K | Estado: Abierto | Usuario: Administrador</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

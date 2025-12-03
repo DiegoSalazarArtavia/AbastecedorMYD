@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/reportes.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Abastecedor MYD</h1>
+            <p>Modulo de Reportes</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="contabilidad.html">Contabilidad</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="pos.html">Punto de Venta</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="crm.html">Clientes</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="trazabilidad.html">Trazabilidad</a></li>
+                <li><a href="usuarios.html">Usuarios</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="backup.html">Backup</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+            <span>Administrador</span>
+            <button class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="module-container">
+        <h1 class="module-title">Reportes del Abastecedor</h1>
+
+        <section id="reportes-ventas" class="report-section">
+            <h2>📈 Reportes de Ventas</h2>
+
+            <div class="report-card">
+                <div class="report-options">
+                    <div class="report-option-card">
+                        <div class="option-header">
+                            <span class="option-icon">📅</span>
+                            <h4>Reporte Diario</h4>
+                        </div>
+                        <div class="option-details">
+                            <p>Ventas del día detalladas</p>
+                            <div class="option-period">
+                                <strong>Fecha:</strong> 15/12/2024
+                            </div>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-primary static-form">
+                                📊 Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="report-option-card">
+                        <div class="option-header">
+                            <span class="option-icon">📅</span>
+                            <h4>Reporte Semanal</h4>
+                        </div>
+                        <div class="option-details">
+                            <p>Comparativo semana a semana</p>
+                            <div class="option-period">
+                                <strong>Semana:</strong> 9-15 Diciembre
+                            </div>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-primary static-form">
+                                📊 Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="report-option-card">
+                        <div class="option-header">
+                            <span class="option-icon">📅</span>
+                            <h4>Reporte Mensual</h4>
+                        </div>
+                        <div class="option-details">
+                            <p>Análisis completo del mes</p>
+                            <div class="option-period">
+                                <strong>Mes:</strong> Diciembre 2024
+                            </div>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-primary static-form">
+                                📊 Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-preview">
+                    <h4>Vista Previa - Ventas Diciembre</h4>
+                    <div class="preview-chart">
+                        <div class="chart-bars">
+                            <div class="chart-bar" style="height: 60%;">
+                                <span class="bar-label">Sep</span>
+                                <span class="bar-value">₡2.1M</span>
+                            </div>
+                            <div class="chart-bar" style="height: 70%;">
+                                <span class="bar-label">Oct</span>
+                                <span class="bar-value">₡2.4M</span>
+                            </div>
+                            <div class="chart-bar" style="height: 85%;">
+                                <span class="bar-label">Nov</span>
+                                <span class="bar-value">₡2.8M</span>
+                            </div>
+                            <div class="chart-bar current" style="height: 100%;">
+                                <span class="bar-label">Dic*</span>
+                                <span class="bar-value">₡3.2M*</span>
+                            </div>
+                        </div>
+                        <div class="chart-legend">
+                            <p>*Proyectado al 31/12</p>
+                        </div>
+                    </div>
+
+                    <div class="preview-summary">
+                        <div class="summary-item">
+                            <strong>Ventas Acumuladas:</strong>
+                            <span>₡ 2,845,620</span>
+                        </div>
+                        <div class="summary-item">
+                            <strong>Crecimiento vs Nov:</strong>
+                            <span class="growth-positive">+15%</span>
+                        </div>
+                        <div class="summary-item">
+                            <strong>Ticket Promedio:</strong>
+                            <span>₡ 4,520</span>
+                        </div>
+                        <div class="summary-item">
+                            <strong>Clientes Día:</strong>
+                            <span>45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos-mas-vendidos" class="report-section">
+            <h2>🏆 Productos Más Vendidos</h2>
+
+            <div class="report-card">
+                <div class="top-products-controls">
+                    <div class="filter-controls">
+                        <div class="filter-group">
+                            <label>Período:</label>
+                            <select class="static-form">
+                                <option selected>Diciembre 2024</option>
+                                <option>Noviembre 2024</option>
+                                <option>Últimos 3 meses</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Categoría:</label>
+                            <select class="static-form">
+                                <option selected>Todas las categorías</option>
+                                <option>Alimentos</option>
+                                <option>Herramientas</option>
+                                <option>Tuberías</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="export-controls">
+                        <div class="btn-success static-form">
+                            📥 Exportar a Excel
+                        </div>
+                    </div>
+                </div>
+
+                <div class="top-products-table">
+                    <div class="table-header">
+                        <div class="header-col rank">#</div>
+                        <div class="header-col product">Producto</div>
+                        <div class="header-col category">Categoría</div>
+                        <div class="header-col units">Unidades</div>
+                        <div class="header-col sales">Ventas</div>
+                        <div class="header-col margin">Margen</div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="col rank">1</div>
+                        <div class="col product">
+                            <strong>Arroz 95% grano entero</strong>
+                            <p class="product-code">ARR-001 | 5kg</p>
+                        </div>
+                        <div class="col category">
+                            <span class="category-tag food">Alimentos</span>
+                        </div>
+                        <div class="col units">
+                            <div class="units-value">245</div>
+                            <div class="units-trend positive">↑ 12%</div>
+                        </div>
+                        <div class="col sales">₡ 796,250</div>
+                        <div class="col margin">
+                            <div class="margin-bar">
+                                <div class="bar-fill" style="width: 65%"></div>
+                            </div>
+                            <div class="margin-value">65%</div>
+                        </div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="col rank">2</div>
+                        <div class="col product">
+                            <strong>Martillo de carpintero 16oz</strong>
+                            <p class="product-code">HER-005</p>
+                        </div>
+                        <div class="col category">
+                            <span class="category-tag tools">Herramientas</span>
+                        </div>
+                        <div class="col units">
+                            <div class="units-value">42</div>
+                            <div class="units-trend positive">↑ 8%</div>
+                        </div>
+                        <div class="col sales">₡ 357,000</div>
+                        <div class="col margin">
+                            <div class="margin-bar">
+                                <div class="bar-fill" style="width: 72%"></div>
+                            </div>
+                            <div class="margin-value">72%</div>
+                        </div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="col rank">3</div>
+                        <div class="col product">
+                            <strong>Tubo PVC 1/2" (6m)</strong>
+                            <p class="product-code">TUB-003</p>
+                        </div>
+                        <div class="col category">
+                            <span class="category-tag plumbing">Tuberías</span>
+                        </div>
+                        <div class="col units">
+                            <div class="units-value">38</div>
+                            <div class="units-trend stable">→</div>
+                        </div>
+                        <div class="col sales">₡ 159,600</div>
+                        <div class="col margin">
+                            <div class="margin-bar">
+                                <div class="bar-fill" style="width: 58%"></div>
+                            </div>
+                            <div class="margin-value">58%</div>
+                        </div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="col rank">4</div>
+                        <div class="col product">
+                            <strong>Aceite vegetal 1L</strong>
+                            <p class="product-code">ACE-001</p>
+                        </div>
+                        <div class="col category">
+                            <span class="category-tag food">Alimentos</span>
+                        </div>
+                        <div class="col units">
+                            <div class="units-value">35</div>
+                            <div class="units-trend negative">↓ 5%</div>
+                        </div>
+                        <div class="col sales">₡ 99,750</div>
+                        <div class="col margin">
+                            <div class="margin-bar">
+                                <div class="bar-fill" style="width: 52%"></div>
+                            </div>
+                            <div class="margin-value">52%</div>
+                        </div>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="col rank">5</div>
+                        <div class="col product">
+                            <strong>Frijoles negros 1kg</strong>
+                            <p class="product-code">FRI-002</p>
+                        </div>
+                        <div class="col category">
+                            <span class="category-tag food">Alimentos</span>
+                        </div>
+                        <div class="col units">
+                            <div class="units-value">32</div>
+                            <div class="units-trend positive">↑ 15%</div>
+                        </div>
+                        <div class="col sales">₡ 68,800</div>
+                        <div class="col margin">
+                            <div class="margin-bar">
+                                <div class="bar-fill" style="width: 48%"></div>
+                            </div>
+                            <div class="margin-value">48%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="top-products-insights">
+                    <h4>💡 Información Clave</h4>
+                    <div class="insights-grid">
+                        <div class="insight-card">
+                            <div class="insight-header">
+                                <span class="insight-icon">💰</span>
+                                <h5>Ingresos Totales Top 10</h5>
+                            </div>
+                            <div class="insight-value">₡ 1,825,400</div>
+                            <div class="insight-detail">
+                                <p>Representan el <strong>65%</strong> de las ventas totales</p>
+                            </div>
+                        </div>
+
+                        <div class="insight-card">
+                            <div class="insight-header">
+                                <span class="insight-icon">📦</span>
+                                <h5>Productos más Rentables</h5>
+                            </div>
+                            <div class="insight-value">Herramientas</div>
+                            <div class="insight-detail">
+                                <p>Margen promedio: <strong>68%</strong></p>
+                            </div>
+                        </div>
+
+                        <div class="insight-card">
+                            <div class="insight-header">
+                                <span class="insight-icon">📈</span>
+                                <h5>Tendencia de Crecimiento</h5>
+                            </div>
+                            <div class="insight-value">+12%</div>
+                            <div class="insight-detail">
+                                <p>Crecimiento promedio vs mes anterior</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reportes-clientes" class="report-section">
+            <h2>👥 Reportes de Clientes</h2>
+
+            <div class="report-card">
+                <div class="client-reports-options">
+                    <div class="report-type-card">
+                        <div class="type-header">
+                            <span class="type-icon">👑</span>
+                            <h4>Clientes Top</h4>
+                        </div>
+                        <div class="type-description">
+                            <p>Top 10 clientes por compras</p>
+                        </div>
+                        <div class="type-actions">
+                            <div class="btn-primary static-form">
+                                Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="report-type-card">
+                        <div class="type-header">
+                            <span class="type-icon">📉</span>
+                            <h4>Clientes Inactivos</h4>
+                        </div>
+                        <div class="type-description">
+                            <p>Sin compras en 30+ días</p>
+                        </div>
+                        <div class="type-actions">
+                            <div class="btn-warning static-form">
+                                Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="report-type-card">
+                        <div class="type-header">
+                            <span class="type-icon">🎯</span>
+                            <h4>Segmentación</h4>
+                        </div>
+                        <div class="type-description">
+                            <p>Análisis por tipo de cliente</p>
+                        </div>
+                        <div class="type-actions">
+                            <div class="btn-primary static-form">
+                                Ver Reporte
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="client-stats">
+                    <h4>Estadísticas de Clientes</h4>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-value">185</div>
+                            <div class="stat-label">Total Clientes</div>
+                            <div class="stat-trend positive">↑ 12 este mes</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-value">45</div>
+                            <div class="stat-label">Clientes Activos Hoy</div>
+                            <div class="stat-trend positive">↑ 8% vs ayer</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Clientes Gold</div>
+                            <div class="stat-trend stable">→</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-value">₡ 4,520</div>
+                            <div class="stat-label">Ticket Promedio</div>
+                            <div class="stat-trend positive">↑ 5%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reportes-automaticos" class="report-section">
+            <h2>📧 Reportes Automáticos</h2>
+
+            <div class="report-card">
+                <div class="auto-reports-config">
+                    <h4>Configuración de Envío Automático</h4>
+                    <div class="config-grid">
+                        <div class="config-item">
+                            <div class="config-label">
+                                <span class="config-icon">📅</span>
+                                <strong>Reporte Diario</strong>
+                            </div>
+                            <div class="config-details">
+                                <p><strong>Envío:</strong> 8:00 PM diariamente</p>
+                                <p><strong>Destinatarios:</strong> admin@abastecedormyd.com</p>
+                                <p><strong>Formato:</strong> PDF</p>
+                            </div>
+                            <div class="config-status">
+                                <span class="status-tag success">Activo</span>
+                            </div>
+                        </div>
+
+                        <div class="config-item">
+                            <div class="config-label">
+                                <span class="config-icon">📅</span>
+                                <strong>Reporte Semanal</strong>
+                            </div>
+                            <div class="config-details">
+                                <p><strong>Envío:</strong> Lunes 9:00 AM</p>
+                                <p><strong>Destinatarios:</strong> gerente@abastecedormyd.com</p>
+                                <p><strong>Formato:</strong> Excel + PDF</p>
+                            </div>
+                            <div class="config-status">
+                                <span class="status-tag success">Activo</span>
+                            </div>
+                        </div>
+
+                        <div class="config-item">
+                            <div class="config-label">
+                                <span class="config-icon">📅</span>
+                                <strong>Alertas Stock</strong>
+                            </div>
+                            <div class="config-details">
+                                <p><strong>Envío:</strong> 10:00 AM diariamente</p>
+                                <p><strong>Destinatarios:</strong> almacen@abastecedormyd.com</p>
+                                <p><strong>Condición:</strong> Stock < mínimo</p>
+                            </div>
+                            <div class="config-status">
+                                <span class="status-tag success">Activo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="auto-reports-history">
+                    <h4>Historial de Envíos</h4>
+                    <div class="history-list">
+                        <div class="history-item success">
+                            <div class="history-icon">✅</div>
+                            <div class="history-details">
+                                <p><strong>Reporte Diario</strong> enviado</p>
+                                <p>15/12/2024 20:00 - 3 destinatarios</p>
+                            </div>
+                        </div>
+
+                        <div class="history-item success">
+                            <div class="history-icon">✅</div>
+                            <div class="history-details">
+                                <p><strong>Alertas Stock</strong> enviado</p>
+                                <p>15/12/2024 10:00 - 2 destinatarios</p>
+                            </div>
+                        </div>
+
+                        <div class="history-item success">
+                            <div class="history-icon">✅</div>
+                            <div class="history-details">
+                                <p><strong>Reporte Semanal</strong> enviado</p>
+                                <p>09/12/2024 09:00 - 4 destinatarios</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Reportes &copy; 2024</p>
+        <p class="footer-info">Reportes generados hoy: 5 | Próximo envío automático: 20:00</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

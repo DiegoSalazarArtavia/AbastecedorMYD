@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punto de Venta - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/pos.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de Punto de Venta(POS)</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <div class="pos-layout">
+            <div class="pos-left">
+                <section class="pos-section">
+                    <h2>🛒 Productos Disponibles</h2>
+                    
+                    <div class="search-controls">
+                        <div class="search-box static-form">
+                            <input type="text" placeholder="🔍 Buscar producto..." value="arroz" readonly>
+                            <div class="btn-secondary">Buscar</div>
+                        </div>
+                        
+                        <div class="category-filters">
+                            <div class="filter-btn active">Todos</div>
+                            <div class="filter-btn">Alimentos</div>
+                            <div class="filter-btn">Herramientas</div>
+                            <div class="filter-btn">Tuberías</div>
+                            <div class="filter-btn">Limpieza</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-grid">
+                        <div class="product-card" data-category="food">
+                            <div class="product-image">
+                                <span>🍚</span>
+                            </div>
+                            <div class="product-info">
+                                <h4>Arroz 95% grano entero</h4>
+                                <p class="product-price">₡ 3,250</p>
+                                <p class="product-detail">5kg | Código: ARR-001</p>
+                                <p class="product-stock stock-high">Stock: 85</p>
+                            </div>
+                            <div class="product-action">
+                                <div class="btn-add static-form">+ Agregar</div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="tools">
+                            <div class="product-image">
+                                <span>🛠️</span>
+                            </div>
+                            <div class="product-info">
+                                <h4>Martillo de carpintero</h4>
+                                <p class="product-price">₡ 8,500</p>
+                                <p class="product-detail">16oz | Código: HER-005</p>
+                                <p class="product-stock stock-medium">Stock: 18</p>
+                            </div>
+                            <div class="product-action">
+                                <div class="btn-add static-form">+ Agregar</div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="plumbing">
+                            <div class="product-image">
+                                <span>🚰</span>
+                            </div>
+                            <div class="product-info">
+                                <h4>Tubo PVC 1/2"</h4>
+                                <p class="product-price">₡ 4,200</p>
+                                <p class="product-detail">6 metros | Código: TUB-003</p>
+                                <p class="product-stock stock-low">Stock: 5</p>
+                            </div>
+                            <div class="product-action">
+                                <div class="btn-add static-form">+ Agregar</div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="food">
+                            <div class="product-image">
+                                <span>🥫</span>
+                            </div>
+                            <div class="product-info">
+                                <h4>Aceite vegetal</h4>
+                                <p class="product-price">₡ 2,850</p>
+                                <p class="product-detail">1 Litro | Código: ACE-001</p>
+                                <p class="product-stock stock-critical">Stock: 3</p>
+                            </div>
+                            <div class="product-action">
+                                <div class="btn-add static-form">+ Agregar</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <div class="pos-right">
+                <section class="pos-section">
+                    <h2>📋 Carrito de Compra</h2>
+                    
+                    <div class="cart-container">
+                        <div class="cart-header">
+                            <div class="sale-info">
+                                <h3>Venta #001245</h3>
+                                <p class="sale-time">15/12/2024 14:30</p>
+                            </div>
+                            <div class="client-info">
+                                <p><strong>Cliente:</strong> Restaurante "El Sazón"</p>
+                                <p><strong>Tipo:</strong> Cliente Gold</p>
+                            </div>
+                        </div>
+                        
+                        <div class="cart-items">
+                            <div class="cart-item">
+                                <div class="item-info">
+                                    <h5>Arroz 95% grano entero</h5>
+                                    <p class="item-detail">5kg | ₡ 3,250 c/u</p>
+                                </div>
+                                <div class="item-quantity">
+                                    <span class="qty-label">Cantidad:</span>
+                                    <span class="qty-value">10</span>
+                                </div>
+                                <div class="item-total">
+                                    ₡ 32,500
+                                </div>
+                            </div>
+                            
+                            <div class="cart-item">
+                                <div class="item-info">
+                                    <h5>Aceite vegetal 1L</h5>
+                                    <p class="item-detail">1L | ₡ 2,850 c/u</p>
+                                </div>
+                                <div class="item-quantity">
+                                    <span class="qty-label">Cantidad:</span>
+                                    <span class="qty-value">6</span>
+                                </div>
+                                <div class="item-total">
+                                    ₡ 17,100
+                                </div>
+                            </div>
+                            
+                            <div class="cart-item">
+                                <div class="item-info">
+                                    <h5>Frijoles negros 1kg</h5>
+                                    <p class="item-detail">1kg | ₡ 2,150 c/u</p>
+                                </div>
+                                <div class="item-quantity">
+                                    <span class="qty-label">Cantidad:</span>
+                                    <span class="qty-value">8</span>
+                                </div>
+                                <div class="item-total">
+                                    ₡ 17,200
+                                </div>
+                            </div>
+                            
+                            <div class="cart-item">
+                                <div class="item-info">
+                                    <h5>Harina de trigo 2kg</h5>
+                                    <p class="item-detail">2kg | ₡ 2,800 c/u</p>
+                                </div>
+                                <div class="item-quantity">
+                                    <span class="qty-label">Cantidad:</span>
+                                    <span class="qty-value">5</span>
+                                </div>
+                                <div class="item-total">
+                                    ₡ 14,000
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="cart-summary">
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span>₡ 80,800</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Descuento (8%):</span>
+                                <span class="discount">- ₡ 6,464</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>IVA (13%):</span>
+                                <span>₡ 9,664</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>TOTAL:</span>
+                                <span>₡ 84,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="pos-section">
+                    <h2>💳 Proceso de Pago</h2>
+                    
+                    <div class="payment-container">
+                        <div class="payment-methods">
+                            <h4>Método de Pago</h4>
+                            <div class="method-options">
+                                <div class="method-option selected">
+                                    <span class="method-icon">💵</span>
+                                    <span class="method-name">Efectivo</span>
+                                </div>
+                                
+                                <div class="method-option">
+                                    <span class="method-icon">💳</span>
+                                    <span class="method-name">Tarjeta</span>
+                                </div>
+                                
+                                <div class="method-option">
+                                    <span class="method-icon">📱</span>
+                                    <span class="method-name">Sinpe Móvil</span>
+                                </div>
+                                
+                                <div class="method-option">
+                                    <span class="method-icon">🏦</span>
+                                    <span class="method-name">Transferencia</span>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-details">
+                                <div class="payment-amount">
+                                    <label>Monto Recibido:</label>
+                                    <div class="amount-input">₡ 100,000</div>
+                                </div>
+                                <div class="payment-change">
+                                    <label>Cambio:</label>
+                                    <div class="change-amount">₡ 16,000</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="payment-actions">
+                            <div class="action-buttons">
+                                <div class="btn-secondary static-form">
+                                    ❌ Cancelar Venta
+                                </div>
+                                <div class="btn-success static-form">
+                                    ✅ Completar Venta
+                                </div>
+                            </div>
+                            
+                            <div class="payment-note">
+                                <p><strong>Nota:</strong> Venta a crédito autorizada para cliente Gold</p>
+                                <p>Límite: ₡200,000 | Utilizado: ₡85,450 | Disponible: ₡114,550</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <div class="sale-receipt">
+                    <div class="receipt-header">
+                        <h3>✅ Venta Completada</h3>
+                        <span class="receipt-number">#001245</span>
+                    </div>
+                    <div class="receipt-details">
+                        <div class="detail-item">
+                            <strong>Fecha:</strong> 15/12/2024 14:30
+                        </div>
+                        <div class="detail-item">
+                            <strong>Cliente:</strong> Restaurante "El Sazón"
+                        </div>
+                        <div class="detail-item">
+                            <strong>Cajero:</strong> Ana Gómez
+                        </div>
+                        <div class="detail-item">
+                            <strong>Total:</strong> ₡ 84,000
+                        </div>
+                        <div class="detail-item">
+                            <strong>Método:</strong> Efectivo
+                        </div>
+                        <div class="detail-item">
+                            <strong>Cambio:</strong> ₡ 16,000
+                        </div>
+                    </div>
+                    <div class="receipt-actions">
+                        <div class="btn-secondary static-form">
+                            🖨️ Imprimir Factura
+                        </div>
+                        <div class="btn-secondary static-form">
+                            📧 Enviar por Email
+                        </div>
+                        <div class="btn-primary static-form">
+                            🆕 Nueva Venta
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Punto de Venta &copy; 2024</p>
+        <p class="footer-info">Cajero: Ana Gómez | Caja: #001 | Ventas hoy: ₡203,380 | Clientes: 45</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración Backup - Sistema MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/backup.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de Backup</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <h1 class="module-title">Copia de Seguridad del Sistema</h1>
+        
+        <section id="backup-manual" class="backup-section">
+            <h2>Copia de Seguridad Manual</h2>
+            
+            <div class="backup-card">
+                <div class="backup-header">
+                    <h3>Estado Actual del Sistema</h3>
+                    <div class="backup-info">
+                        <span class="last-backup">Última copia: Hoy 08:00 AM</span>
+                        <span class="backup-size">Tamaño: 850 MB</span>
+                    </div>
+                </div>
+                
+                <div class="backup-actions">
+                    <div class="backup-warning info-box">
+                        <span>💾</span>
+                        <p>Esta copia incluye: Base de datos completa + Imágenes de productos + Registros contables</p>
+                    </div>
+                    
+                    <div class="btn-primary btn-large static-form">
+                        <span>⚠️ FUNCIÓN DESHABILITADA</span><br>
+                        <small>Contacte al soporte para realizar copias manuales</small>
+                    </div>
+                    
+                    <div class="backup-complete">
+                        <div class="success-message">
+                            <h4>📋 Última Copia Realizada</h4>
+                            <div class="backup-details">
+                                <p><strong>Fecha:</strong> 15/12/2024 08:00 AM</p>
+                                <p><strong>Tamaño:</strong> 850 MB</p>
+                                <p><strong>Contenido:</strong> 1,245 productos, 185 clientes, 45 proveedores</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="backup-automatico" class="backup-section">
+            <h2>Programación de Copias Automáticas</h2>
+            
+            <div class="backup-card">
+                <h3>Configuración Actual</h3>
+                
+                <div class="backup-settings">
+                    <div class="setting-item">
+                        <strong>Frecuencia:</strong> Diaria
+                    </div>
+                    <div class="setting-item">
+                        <strong>Hora:</strong> 02:00 AM
+                    </div>
+                    <div class="setting-item">
+                        <strong>Retención:</strong> 30 días
+                    </div>
+                    <div class="setting-item">
+                        <strong>Notificaciones:</strong> admin@abastecedormyd.com
+                    </div>
+                </div>
+                
+                <div class="config-confirmation info-box">
+                    <p>✅ Configuración activa. El sistema realiza copias automáticas todas las noches.</p>
+                    <p>📧 Se guardan las últimas 4 semanas de respaldo.</p>
+                </div>
+                
+                <div class="scheduled-backups">
+                    <h4>Próximas Copias Programadas</h4>
+                    <div class="backup-schedule">
+                        <div class="schedule-item">
+                            <div class="schedule-info">
+                                <strong>Copia Diaria</strong>
+                                <span>⏰ 16/12/2024 02:00 AM</span>
+                                <span>📁 Mantiene: 30 copias</span>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-tag success">Programada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="politicas-retencion" class="backup-section">
+            <h2>Políticas de Retención</h2>
+            
+            <div class="backup-card">
+                <div class="backup-header">
+                    <h3>Almacenamiento Actual</h3>
+                    <div class="storage-info">
+                        <div class="storage-meter">
+                            <div class="meter-label">
+                                <span>Espacio utilizado:</span>
+                                <span class="meter-value">42%</span>
+                            </div>
+                            <div class="meter-bar">
+                                <div class="meter-fill" style="width: 42%"></div>
+                            </div>
+                            <div class="meter-details">
+                                <span>4.2 GB / 10.0 GB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="retention-rules">
+                    <h4>Políticas Configuradas</h4>
+                    <div class="rules-list">
+                        <div class="rule-item">
+                            <span class="rule-icon">📅</span>
+                            <div class="rule-details">
+                                <strong>Copias Diarias</strong>
+                                <p>Conservadas por 7 días</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-icon">📅</span>
+                            <div class="rule-details">
+                                <strong>Copias Semanales</strong>
+                                <p>Conservadas por 30 días</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-icon">📅</span>
+                            <div class="rule-details">
+                                <strong>Copias Mensuales</strong>
+                                <p>Conservadas por 12 meses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="retention-warning warning-box">
+                    <span>ℹ️</span>
+                    <p>El sistema mantiene siempre al menos una copia reciente disponible para recuperación.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Gestión &copy; 2024</p>
+        <p class="footer-info">Estado backup: Activo | Próxima copia: Mañana 02:00 AM | Espacio: 5.8 GB libre</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

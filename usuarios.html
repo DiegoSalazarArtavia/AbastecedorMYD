@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usuarios - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/usuarios.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Abastecedor MYD</h1>
+            <p>Modulo de Usuarios</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="contabilidad.html">Contabilidad</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="pos.html">Punto de Venta</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="crm.html">Clientes</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="trazabilidad.html">Trazabilidad</a></li>
+                <li><a href="usuarios.html">Usuarios</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="backup.html">Backup</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+            <span>Administrador</span>
+            <button class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="module-container">
+        <h1 class="module-title">Gestión de Usuarios y Permisos</h1>
+
+        <section id="registro-usuarios" class="user-section">
+            <h2>👤 Registro de Usuarios</h2>
+
+            <div class="user-card">
+                <div class="section-tabs">
+                    <div class="tab-btn active" data-tab="nuevo-usuario">
+                        Nuevo Usuario
+                    </div>
+                    <div class="tab-btn" data-tab="editar-usuario">Editar Usuario</div>
+                    <div class="tab-btn" data-tab="bloquear-usuario">
+                        Bloquear/Activar
+                    </div>
+                </div>
+
+                <div class="tab-content active" id="nuevo-usuario">
+                    <div class="user-form static-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Cédula/Identificación *</label>
+                                <input type="text" value="1-1111-1111" readonly />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Nombre Completo *</label>
+                                <input type="text" value="Juan Carlos Rojas" readonly />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" value="jcarlos@abastecedor.com" readonly />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Teléfono</label>
+                                <input type="tel" value="8888-9999" readonly />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Rol/Perfil *</label>
+                                <select readonly>
+                                    <option value="administrador" selected>
+                                        Administrador
+                                    </option>
+                                    <option value="cajero">Cajero</option>
+                                    <option value="vendedor">Vendedor</option>
+                                    <option value="almacenista">Almacenista</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Sucursal</label>
+                                <select readonly>
+                                    <option value="principal" selected>Principal</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Contraseña Temporal</label>
+                            <div class="password-field">
+                                <input type="password" value="********" readonly />
+                                <div class="password-hint">
+                                    El usuario cambiará en primer ingreso
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <div class="btn-primary static-form">👤 Crear Usuario</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gestion-permisos" class="user-section">
+            <h2>🔐 Gestión de Permisos</h2>
+
+            <div class="user-card">
+                <div class="permissions-controls">
+                    <div class="role-selector">
+                        <label>Seleccionar Rol:</label>
+                        <select class="static-form">
+                            <option value="administrador" selected>Administrador</option>
+                            <option value="cajero">Cajero</option>
+                            <option value="vendedor">Vendedor</option>
+                            <option value="almacenista">Almacenista</option>
+                        </select>
+                    </div>
+
+                    <div class="role-description">
+                        <p id="role-desc">
+                            Acceso completo a todos los módulos del sistema.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="permissions-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Módulo</th>
+                                <th>Ver</th>
+                                <th>Crear</th>
+                                <th>Editar</th>
+                                <th>Eliminar</th>
+                                <th>Reportes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dashboard</td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Contabilidad</td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Inventario</td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Punto de Venta</td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Clientes (CRM)</td>
+                                <td><input type="checkbox" checked disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Proveedores</td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Trazabilidad</td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                            </tr>
+                            <tr>
+                                <td>Usuarios</td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                                <td><input type="checkbox" disabled /></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="permissions-summary">
+                    <h4>📋 Resumen de Permisos - Rol: Administrador</h4>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <strong>Módulos con acceso:</strong> 8/8
+                        </div>
+                        <div class="summary-item">
+                            <strong>Permisos de escritura:</strong> 6/8
+                        </div>
+                        <div class="summary-item">
+                            <strong>Permisos de eliminación:</strong> 0/8
+                        </div>
+                        <div class="summary-item">
+                            <strong>Permisos de reportes:</strong> 4/8
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <div class="btn-primary static-form">💾 Guardar Configuración</div>
+                    <div class="btn-secondary static-form">
+                        🔄 Restaurar Valores Default
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="listado-usuarios" class="user-section">
+            <h2>📋 Listado de Usuarios Activos</h2>
+
+            <div class="user-card">
+                <div class="users-controls">
+                    <div class="search-box static-form">
+                        <input type="text" placeholder="Buscar usuario..." readonly />
+                        <div class="search-button">🔍</div>
+                    </div>
+
+                    <div class="filter-controls">
+                        <select class="static-form">
+                            <option value="">Todos los roles</option>
+                            <option value="administrador">Administradores</option>
+                            <option value="cajero">Cajeros</option>
+                        </select>
+
+                        <select class="static-form">
+                            <option value="">Todos los estados</option>
+                            <option value="activo">Activos</option>
+                            <option value="inactivo">Inactivos</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="users-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Email</th>
+                                <th>Rol</th>
+                                <th>Último Acceso</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="user-avatar">
+                                        <span>👑</span>
+                                        <div class="user-details">
+                                            <strong>Juan Carlos Rojas</strong>
+                                            <p>Cédula: 1-1111-1111</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>jcarlos@abastecedor.com</td>
+                                <td><span class="role-tag admin">Administrador</span></td>
+                                <td>Hoy 14:30</td>
+                                <td><span class="status-tag success">Activo</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <div class="btn-action static-form" title="Editar">
+                                            ✏️
+                                        </div>
+                                        <div class="btn-action static-form" title="Reiniciar contraseña">
+                                            🔑
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="user-avatar">
+                                        <span>💼</span>
+                                        <div class="user-details">
+                                            <strong>Ana Gómez</strong>
+                                            <p>Cédula: 2-2222-2222</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>ana.gomez@abastecedor.com</td>
+                                <td><span class="role-tag cajero">Cajero</span></td>
+                                <td>Hoy 13:45</td>
+                                <td><span class="status-tag success">Activo</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <div class="btn-action static-form" title="Editar">
+                                            ✏️
+                                        </div>
+                                        <div class="btn-action static-form" title="Reiniciar contraseña">
+                                            🔑
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="user-avatar">
+                                        <span>📦</span>
+                                        <div class="user-details">
+                                            <strong>Carlos López</strong>
+                                            <p>Cédula: 3-3333-3333</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>carlos.lopez@abastecedor.com</td>
+                                <td><span class="role-tag almacenista">Almacenista</span></td>
+                                <td>Ayer 17:20</td>
+                                <td><span class="status-tag success">Activo</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <div class="btn-action static-form" title="Editar">
+                                            ✏️
+                                        </div>
+                                        <div class="btn-action static-form" title="Reiniciar contraseña">
+                                            🔑
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="user-avatar">
+                                        <span>📊</span>
+                                        <div class="user-details">
+                                            <strong>María Rodríguez</strong>
+                                            <p>Cédula: 4-4444-4444</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>maria.rodriguez@abastecedor.com</td>
+                                <td><span class="role-tag vendedor">Limpieza</span></td>
+                                <td>12/12/2024</td>
+                                <td><span class="status-tag warning">Inactivo</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <div class="btn-action static-form" title="Activar">
+                                            ✅
+                                        </div>
+                                        <div class="btn-action static-form" title="Editar">
+                                            ✏️
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="users-summary">
+                    <div class="summary-stats">
+                        <div class="stat-item"><strong>Total usuarios:</strong> 4</div>
+                        <div class="stat-item"><strong>Activos:</strong> 3</div>
+                        <div class="stat-item"><strong>Inactivos:</strong> 1</div>
+                        <div class="stat-item">
+                            <strong>Último registro:</strong> 01/12/2024
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="historial-accesos" class="user-section">
+            <h2>📝 Historial de Accesos</h2>
+
+            <div class="user-card">
+                <div class="access-controls">
+                    <div class="date-range static-form">
+                        <input type="date" value="2024-12-15" readonly />
+                        <span>a</span>
+                        <input type="date" value="2024-12-15" readonly />
+                        <div class="btn-secondary static-form">Filtrar</div>
+                    </div>
+
+                    <div class="user-filter">
+                        <select class="static-form">
+                            <option value="">Todos los usuarios</option>
+                            <option value="1" selected>Juan Carlos Rojas</option>
+                            <option value="2">Ana Gómez</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="access-history">
+                    <div class="history-item success">
+                        <div class="history-icon">✅</div>
+                        <div class="history-content">
+                            <h5>Acceso exitoso</h5>
+                            <p><strong>Usuario:</strong> Juan Carlos Rojas</p>
+                            <p><strong>Fecha/Hora:</strong> 15/12/2024 14:30:25</p>
+                            <p><strong>IP:</strong> 192.168.1.100</p>
+                            <p><strong>Dispositivo:</strong> Desktop - Windows 10</p>
+                            <p><strong>Módulo:</strong> Dashboard</p>
+                        </div>
+                    </div>
+
+                    <div class="history-item warning">
+                        <div class="history-icon">⚠️</div>
+                        <div class="history-content">
+                            <h5>Intento fallido</h5>
+                            <p><strong>Usuario:</strong> maria.rodriguez@abastecedor.com</p>
+                            <p><strong>Fecha/Hora:</strong> 15/12/2024 14:25:10</p>
+                            <p><strong>IP:</strong> 192.168.1.50</p>
+                            <p><strong>Razón:</strong> Contraseña incorrecta</p>
+                            <p><strong>Intentos:</strong> 2/5</p>
+                        </div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="history-icon">🔒</div>
+                        <div class="history-content">
+                            <h5>Cierre de sesión</h5>
+                            <p><strong>Usuario:</strong> Ana Gómez</p>
+                            <p><strong>Fecha/Hora:</strong> 15/12/2024 13:50:15</p>
+                            <p><strong>IP:</strong> 192.168.1.75</p>
+                            <p><strong>Sesión:</strong> 2 horas 15 minutos</p>
+                            <p><strong>Actividad:</strong> 45 ventas procesadas</p>
+                        </div>
+                    </div>
+
+                    <div class="history-item success">
+                        <div class="history-icon">✅</div>
+                        <div class="history-content">
+                            <h5>Acceso exitoso</h5>
+                            <p><strong>Usuario:</strong> Carlos López</p>
+                            <p><strong>Fecha/Hora:</strong> 15/12/2024 13:30:00</p>
+                            <p><strong>IP:</strong> 192.168.1.80</p>
+                            <p><strong>Dispositivo:</strong> Tablet - Android</p>
+                            <p><strong>Módulo:</strong> Inventario</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="access-summary">
+                    <h4>📊 Resumen de Actividad - Hoy</h4>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <div class="summary-value">4</div>
+                            <div class="summary-label">Accesos totales</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-value">3</div>
+                            <div class="summary-label">Accesos exitosos</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-value">1</div>
+                            <div class="summary-label">Intentos fallidos</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-value">0</div>
+                            <div class="summary-label">Bloqueos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="export-options">
+                    <div class="btn-secondary static-form">📥 Exportar a Excel</div>
+                    <div class="btn-secondary static-form">📄 Generar Reporte PDF</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="seguridad-politicas" class="user-section">
+            <h2>🛡️ Configuración de Seguridad</h2>
+
+            <div class="user-card">
+                <div class="security-form static-form">
+                    <div class="security-section">
+                        <h4>🔐 Políticas de Contraseñas</h4>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Longitud mínima de contraseña</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="8" min="6" max="20" readonly />
+                                <span>caracteres</span>
+                            </div>
+                        </div>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Requerir complejidad</span>
+                            </div>
+                            <div class="policy-control">
+                                <select readonly>
+                                    <option value="medium" selected>
+                                        Media (mayúsculas, minúsculas, números)
+                                    </option>
+                                    <option value="basic">Básica</option>
+                                    <option value="high">Alta</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Expiración de contraseña</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="90" min="30" max="365" readonly />
+                                <span>días</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="security-section">
+                        <h4>🚨 Bloqueo de Cuentas</h4>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Bloqueo por intentos fallidos</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="5" min="3" max="10" readonly />
+                                <span>intentos</span>
+                            </div>
+                        </div>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Duración del bloqueo</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="30" min="5" max="1440" readonly />
+                                <span>minutos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="security-section">
+                        <h4>⏰ Inactividad de Sesión</h4>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Cierre automático por inactividad</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="30" min="5" max="120" readonly />
+                                <span>minutos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="security-section">
+                        <h4>📧 Notificaciones de Seguridad</h4>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Notificar accesos sospechosos</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="email" value="admin@abastecedor.com" readonly />
+                            </div>
+                        </div>
+
+                        <div class="policy-item">
+                            <div class="policy-label">
+                                <input type="checkbox" checked disabled />
+                                <span>Alertar sobre contraseñas vencidas</span>
+                            </div>
+                            <div class="policy-control">
+                                <input type="number" value="7" min="1" max="30" readonly />
+                                <span>días antes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <div class="btn-primary static-form">💾 Guardar Políticas</div>
+                        <div class="btn-secondary static-form">
+                            🔧 Probar Configuración
+                        </div>
+                    </div>
+                </div>
+
+                <div class="security-status">
+                    <h4>🛡️ Estado de Seguridad del Sistema</h4>
+                    <div class="status-grid">
+                        <div class="status-item good">
+                            <div class="status-icon">✅</div>
+                            <div class="status-content">
+                                <strong>Contraseñas seguras</strong>
+                                <p>100% de usuarios cumplen políticas</p>
+                            </div>
+                        </div>
+
+                        <div class="status-item good">
+                            <div class="status-icon">✅</div>
+                            <div class="status-content">
+                                <strong>Sin intentos sospechosos</strong>
+                                <p>0 bloqueos en últimos 7 días</p>
+                            </div>
+                        </div>
+
+                        <div class="status-item warning">
+                            <div class="status-icon">⚠️</div>
+                            <div class="status-content">
+                                <strong>1 usuario inactivo</strong>
+                                <p>María Rodríguez - 3 días sin acceso</p>
+                            </div>
+                        </div>
+
+                        <div class="status-item good">
+                            <div class="status-icon">✅</div>
+                            <div class="status-content">
+                                <strong>Sistema actualizado</strong>
+                                <p>Última actualización: 10/12/2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Gestión de Usuarios &copy; 2024</p>
+        <p class="footer-info">
+            Usuarios activos: 3 | Último acceso: Hoy 14:30 | Intentos fallidos hoy:
+            1
+        </p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

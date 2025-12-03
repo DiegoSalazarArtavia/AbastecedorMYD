@@ -1,0 +1,281 @@
+/* assets/css/contabilidad.css */
+
+.form-section {
+    margin-bottom: 3rem;
+}
+
+.form-section h2 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+/* Cash closure styles */
+.cash-closure {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.closure-summary h3 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem;
+    background: white;
+    border-radius: 6px;
+    box-shadow: var(--shadow-sm);
+}
+
+.summary-item.total {
+    background: var(--color-secondary);
+    color: white;
+    font-weight: 700;
+}
+
+.summary-label {
+    font-weight: 500;
+}
+
+.summary-value {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Closure actions */
+.closure-actions {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.closure-note {
+    margin-top: 0.5rem;
+    color: var(--color-text-light);
+    font-style: italic;
+}
+
+/* Balance grid */
+.balance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.balance-card {
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-normal);
+}
+
+.balance-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.balance-card.income {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    color: white;
+}
+
+.balance-card.expense {
+    background: linear-gradient(135deg, #e74c3c 0%, #ec7063 100%);
+    color: white;
+}
+
+.balance-card.net {
+    background: linear-gradient(135deg, #3498db 0%, #5dade2 100%);
+    color: white;
+}
+
+.balance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.balance-header h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.balance-icon {
+    font-size: 2rem;
+    opacity: 0.8;
+}
+
+.balance-amount {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+}
+
+.balance-detail {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Balance chart */
+.balance-chart {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.balance-chart h4 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.chart-visual {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 200px;
+    gap: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+}
+
+.chart-bar {
+    flex: 1;
+    background: var(--color-success);
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    padding: 0.5rem;
+    transition: var(--transition-normal);
+    min-height: 40px;
+}
+
+.chart-bar:hover {
+    opacity: 0.8;
+    transform: scaleY(1.05);
+}
+
+/* Tax control */
+.tax-control {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.tax-period h4 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.tax-summary {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+}
+
+.tax-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tax-item.total {
+    border-top: 2px solid var(--color-primary);
+    border-bottom: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-top: 0.5rem;
+}
+
+.tax-amount {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Tax deadline */
+.tax-deadline {
+    margin-top: 1.5rem;
+}
+
+/* Tax documents */
+.tax-documents {
+    margin-top: 1.5rem;
+}
+
+.tax-documents h4 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.documents-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.document-item {
+    background: white;
+    padding: 1rem;
+    border-radius: 6px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    transition: var(--transition-fast);
+}
+
+.document-item:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.doc-icon {
+    font-size: 1.5rem;
+}
+
+/* Trends */
+.trend-up {
+    color: var(--color-success);
+    font-weight: 600;
+}
+
+.trend-neutral {
+    color: var(--color-text-light);
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .balance-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .documents-list {
+        grid-template-columns: 1fr;
+    }
+}

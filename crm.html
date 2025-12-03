@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/crm.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de CRM</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <h1 class="module-title">Gestión de Relación con Clientes</h1>
+        
+        <section id="registro-clientes" class="crm-section">
+            <h2>👤 Registro de Clientes</h2>
+            
+            <div class="crm-card">
+                <div class="section-tabs">
+                    <div class="tab-btn active" data-tab="nuevo-cliente">Nuevo Cliente</div>
+                    <div class="tab-btn" data-tab="buscar-cliente">Buscar Cliente</div>
+                    <div class="tab-btn" data-tab="clientes-frecuentes">Clientes Frecuentes</div>
+                </div>
+                
+                <div class="tab-content active" id="nuevo-cliente">
+                    <div class="client-form static-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Cédula/Identificación *</label>
+                                <input type="text" value="2-1234-5678" readonly>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Nombre Completo *</label>
+                                <input type="text" value="Restaurante El Sazón" readonly>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Teléfono *</label>
+                                <input type="tel" value="2222-8888" readonly>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" value="contacto@elsazon.com" readonly>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Tipo de Cliente</label>
+                                <select readonly>
+                                    <option value="corporativo" selected>Corporativo (Restaurante)</option>
+                                    <option value="frecuente">Frecuente</option>
+                                    <option value="ocasional">Ocasional</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Zona</label>
+                                <select readonly>
+                                    <option value="centro" selected>Centro</option>
+                                    <option value="norte">Norte</option>
+                                    <option value="sur">Sur</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <div class="btn-primary static-form">
+                                👤 Registrar Cliente
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="historial-compras" class="crm-section">
+            <h2>📋 Historial de Compras por Cliente</h2>
+            
+            <div class="crm-card">
+                <div class="client-search">
+                    <h3>Cliente Seleccionado</h3>
+                    <div class="selected-client">
+                        <div class="client-avatar">🏪</div>
+                        <div class="client-details">
+                            <h4>Restaurante "El Sazón"</h4>
+                            <p><strong>Cédula:</strong> 2-1234-5678</p>
+                            <p><strong>Teléfono:</strong> 2222-8888</p>
+                            <p><strong>Tipo:</strong> <span class="client-type gold">Cliente Gold</span></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="purchase-history">
+                    <h4>Historial de Compras (Últimos 3 meses)</h4>
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th># Factura</th>
+                                <th>Productos</th>
+                                <th>Cantidad</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>15/12/2024</td>
+                                <td>001-001-001245</td>
+                                <td>Alimentos básicos</td>
+                                <td>29 unidades</td>
+                                <td>₡ 85,450</td>
+                                <td><span class="status-tag success">Pagado</span></td>
+                            </tr>
+                            <tr>
+                                <td>08/12/2024</td>
+                                <td>001-001-001240</td>
+                                <td>Condimentos y especias</td>
+                                <td>18 unidades</td>
+                                <td>₡ 72,300</td>
+                                <td><span class="status-tag success">Pagado</span></td>
+                            </tr>
+                            <tr>
+                                <td>01/12/2024</td>
+                                <td>001-001-001235</td>
+                                <td>Conservas y enlatados</td>
+                                <td>22 unidades</td>
+                                <td>₡ 94,150</td>
+                                <td><span class="status-tag success">Pagado</span></td>
+                            </tr>
+                            <tr>
+                                <td>24/11/2024</td>
+                                <td>001-001-001230</td>
+                                <td>Alimentos varios</td>
+                                <td>25 unidades</td>
+                                <td>₡ 68,900</td>
+                                <td><span class="status-tag success">Pagado</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <div class="history-summary">
+                        <div class="summary-item">
+                            <strong>Compras totales:</strong> 4
+                        </div>
+                        <div class="summary-item">
+                            <strong>Total gastado:</strong> ₡ 320,800
+                        </div>
+                        <div class="summary-item">
+                            <strong>Ticket promedio:</strong> ₡ 80,200
+                        </div>
+                        <div class="summary-item">
+                            <strong>Frecuencia:</strong> Semanal
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="segmentacion-clientes" class="crm-section">
+            <h2>🎯 Segmentación de Clientes</h2>
+            
+            <div class="crm-card">
+                <h3>Categorías de Clientes</h3>
+                
+                <div class="segmentation-grid">
+                    <div class="segment-card gold">
+                        <div class="segment-header">
+                            <span class="segment-icon">🥇</span>
+                            <h4>Clientes Gold</h4>
+                        </div>
+                        <div class="segment-info">
+                            <p><strong>Criterio:</strong> Compras > ₡300,000/mes</p>
+                            <p><strong>Clientes:</strong> 12</p>
+                            <p><strong>Ventas totales:</strong> ₡4.8M</p>
+                            <p><strong>Beneficios:</strong> 8% descuento, crédito ₡200K</p>
+                        </div>
+                        <div class="segment-actions">
+                            <div class="btn-secondary static-form">
+                                Ver Lista (12)
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="segment-card silver">
+                        <div class="segment-header">
+                            <span class="segment-icon">🥈</span>
+                            <h4>Clientes Silver</h4>
+                        </div>
+                        <div class="segment-info">
+                            <p><strong>Criterio:</strong> ₡150,000-₡300,000/mes</p>
+                            <p><strong>Clientes:</strong> 28</p>
+                            <p><strong>Ventas totales:</strong> ₡5.2M</p>
+                            <p><strong>Beneficios:</strong> 5% descuento, crédito ₡100K</p>
+                        </div>
+                        <div class="segment-actions">
+                            <div class="btn-secondary static-form">
+                                Ver Lista (28)
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="segment-card bronze">
+                        <div class="segment-header">
+                            <span class="segment-icon">🥉</span>
+                            <h4>Clientes Bronze</h4>
+                        </div>
+                        <div class="segment-info">
+                            <p><strong>Criterio:</strong> ₡50,000-₡150,000/mes</p>
+                            <p><strong>Clientes:</strong> 65</p>
+                            <p><strong>Ventas totales:</strong> ₡4.1M</p>
+                            <p><strong>Beneficios:</strong> 2% descuento</p>
+                        </div>
+                        <div class="segment-actions">
+                            <div class="btn-secondary static-form">
+                                Ver Lista (65)
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="segment-card inactive">
+                        <div class="segment-header">
+                            <span class="segment-icon">📉</span>
+                            <h4>Clientes Inactivos</h4>
+                        </div>
+                        <div class="segment-info">
+                            <p><strong>Criterio:</strong> Sin compras en 30+ días</p>
+                            <p><strong>Clientes:</strong> 80</p>
+                            <p><strong>Última compra:</strong> Hace 45 días (promedio)</p>
+                        </div>
+                        <div class="segment-actions">
+                            <div class="btn-warning static-form">
+                                Contactar (80)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="segmentation-stats info-box">
+                    <h4>📊 Estadísticas de Segmentación</h4>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <strong>Total clientes:</strong> 185
+                        </div>
+                        <div class="stat-item">
+                            <strong>Clientes activos:</strong> 105 (57%)
+                        </div>
+                        <div class="stat-item">
+                            <strong>Ingresos segmento Gold:</strong> 43%
+                        </div>
+                        <div class="stat-item">
+                            <strong>Retención anual:</strong> 78%
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="campanas-marketing" class="crm-section">
+            <h2>📢 Campañas de Marketing</h2>
+            
+            <div class="crm-card">
+                <div class="campaign-controls">
+                    <div class="campaign-header">
+                        <h3>Campañas Activas</h3>
+                        <div class="campaign-count">3 campañas</div>
+                    </div>
+                </div>
+                
+                <div class="campaign-list">
+                    <div class="campaign-item active">
+                        <div class="campaign-icon">🎄</div>
+                        <div class="campaign-info">
+                            <h4>Oferta Navideña 2024</h4>
+                            <div class="campaign-details">
+                                <p><strong>Segmento:</strong> Todos los clientes</p>
+                                <p><strong>Vigencia:</strong> 01-25 Diciembre 2024</p>
+                                <p><strong>Beneficio:</strong> 10% descuento en compras > ₡100,000</p>
+                                <p><strong>Respuesta:</strong> 23% de conversión</p>
+                            </div>
+                        </div>
+                        <div class="campaign-status">
+                            <span class="status-tag success">Activa</span>
+                        </div>
+                    </div>
+                    
+                    <div class="campaign-item">
+                        <div class="campaign-icon">🎂</div>
+                        <div class="campaign-info">
+                            <h4>Cumpleaños del Mes</h4>
+                            <div class="campaign-details">
+                                <p><strong>Segmento:</strong> Clientes Gold & Silver</p>
+                                <p><strong>Vigencia:</strong> Permanente</p>
+                                <p><strong>Beneficio:</strong> 15% descuento en aniversario</p>
+                                <p><strong>Clientes este mes:</strong> 8</p>
+                            </div>
+                        </div>
+                        <div class="campaign-status">
+                            <span class="status-tag success">Activa</span>
+                        </div>
+                    </div>
+                    
+                    <div class="campaign-item scheduled">
+                        <div class="campaign-icon">🎉</div>
+                        <div class="campaign-info">
+                            <h4>Año Nuevo 2025</h4>
+                            <div class="campaign-details">
+                                <p><strong>Segmento:</strong> Clientes inactivos</p>
+                                <p><strong>Vigencia:</strong> 26/12/2024 - 10/01/2025</p>
+                                <p><strong>Beneficio:</strong> 20% descuento primera compra</p>
+                                <p><strong>Envío programado:</strong> 26/12/2024</p>
+                            </div>
+                        </div>
+                        <div class="campaign-status">
+                            <span class="status-tag warning">Programada</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="campaign-metrics">
+                    <h4>📈 Métricas de Campañas</h4>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-value">23%</div>
+                            <div class="metric-label">Tasa de conversión</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">₡ 185K</div>
+                            <div class="metric-label">Ventas adicionales</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">45</div>
+                            <div class="metric-label">Clientes reactivados</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">4.2/5</div>
+                            <div class="metric-label">Satisfacción</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reportes-crm" class="crm-section">
+            <h2>📊 Reportes CRM</h2>
+            
+            <div class="crm-card">
+                <h3>Análisis y Reportes de Clientes</h3>
+                
+                <div class="report-options">
+                    <div class="report-option">
+                        <div class="option-icon">📈</div>
+                        <div class="option-content">
+                            <h4>Top 10 Clientes</h4>
+                            <p>Por volumen de compras mensual</p>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-secondary static-form">
+                                Generar
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="report-option">
+                        <div class="option-icon">📊</div>
+                        <div class="option-content">
+                            <h4>Comportamiento de Compra</h4>
+                            <p>Frecuencia, ticket promedio, preferencias</p>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-secondary static-form">
+                                Analizar
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="report-option">
+                        <div class="option-icon">📉</div>
+                        <div class="option-content">
+                            <h4>Retención de Clientes</h4>
+                            <p>Tasa de retención y pérdida</p>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-secondary static-form">
+                                Calcular
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="report-option">
+                        <div class="option-icon">📤</div>
+                        <div class="option-content">
+                            <h4>Exportación de Datos</h4>
+                            <p>Base de clientes en Excel/CSV</p>
+                        </div>
+                        <div class="option-actions">
+                            <div class="btn-success static-form">
+                                Exportar
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="report-preview">
+                    <h4>Vista Previa: Análisis de Clientes</h4>
+                    <div class="preview-content">
+                        <div class="chart-container">
+                            <div class="chart-title">Distribución por Segmento</div>
+                            <div class="chart-pie">
+                                <div class="pie-segment gold" style="--percentage: 25%;">
+                                    <div class="segment-label">Gold 25%</div>
+                                </div>
+                                <div class="pie-segment silver" style="--percentage: 35%;">
+                                    <div class="segment-label">Silver 35%</div>
+                                </div>
+                                <div class="pie-segment bronze" style="--percentage: 40%;">
+                                    <div class="segment-label">Bronze 40%</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="insights">
+                            <div class="insight-item">
+                                <strong>📊 Ingresos por segmento:</strong>
+                                <ul>
+                                    <li>Gold: 43% de los ingresos</li>
+                                    <li>Silver: 35% de los ingresos</li>
+                                    <li>Bronze: 22% de los ingresos</li>
+                                </ul>
+                            </div>
+                            <div class="insight-item">
+                                <strong>🎯 Recomendaciones:</strong>
+                                <ul>
+                                    <li>Enfocar atención en clientes Gold</li>
+                                    <li>Programar campañas para reactivar inactivos</li>
+                                    <li>Crear ofertas para promover Bronze a Silver</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Gestión de Clientes &copy; 2024</p>
+        <p class="footer-info">Clientes totales: 185 | Activos: 105 | Campañas: 3 | Retención: 78%</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contabilidad - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/contabilidad.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de Contabilidad</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <h1 class="module-title">Gestión Contable del Abastecedor</h1>
+        
+        <section id="ingresos" class="form-section">
+            <div class="form-card">
+                <h2>Registrar Ingreso</h2>
+                <div class="static-form">
+                    <div class="form-group">
+                        <label>Fecha *</label>
+                        <input type="date" value="2024-12-15" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Monto *</label>
+                        <input type="number" value="125000" readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Categoría *</label>
+                        <select readonly>
+                            <option value="venta" selected>Venta en mostrador</option>
+                            <option value="mayorista">Venta al por mayor</option>
+                            <option value="credito">Pago de crédito</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Descripción</label>
+                        <input type="text" value="Venta de herramientas y alimentos" readonly>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <div class="btn-primary static-form">
+                            📝 REGISTRO MANUAL REQUERIDO
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-box">
+                    <h4>💡 Información</h4>
+                    <p>Los ingresos se registran automáticamente desde el punto de venta.</p>
+                    <p>Para ingresos manuales, utilice el libro de contabilidad físico.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gastos" class="form-section">
+            <div class="form-card">
+                <h2>Registrar Egreso/Gasto</h2>
+                <div class="static-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Fecha *</label>
+                            <input type="date" value="2024-12-14" readonly>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Monto *</label>
+                            <input type="number" value="45000" readonly>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Categoría *</label>
+                        <select readonly>
+                            <option value="proveedor" selected>Pago a proveedor</option>
+                            <option value="servicios">Servicios (agua, luz)</option>
+                            <option value="salarios">Salarios</option>
+                            <option value="alquiler">Alquiler local</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Proveedor</label>
+                        <input type="text" value="Distribuidora de Alimentos S.A." readonly>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Descripción</label>
+                        <textarea rows="2" readonly>Compra mensual de alimentos básicos</textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <div class="btn-primary static-form">
+                            📋 REGISTRO FÍSICO REQUERIDO
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cierre-caja" class="form-section">
+            <div class="form-card">
+                <h2>Cierre Diario de Caja</h2>
+                
+                <div class="cash-closure">
+                    <div class="closure-summary">
+                        <h3>Resumen del Día (15/12/2024)</h3>
+                        <div class="summary-grid">
+                            <div class="summary-item">
+                                <span class="summary-label">Ventas Efectivo:</span>
+                                <span class="summary-value">₡ 125,450</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Ventas Tarjeta:</span>
+                                <span class="summary-value">₡ 45,780</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Ventas Sinpe:</span>
+                                <span class="summary-value">₡ 32,150</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span class="summary-label">TOTAL VENTAS:</span>
+                                <span class="summary-value">₡ 203,380</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="closure-actions">
+                        <div class="btn-success">
+                            ✅ CERRAR CAJA
+                        </div>
+                        <p class="closure-note">Cierre realizado automáticamente a las 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="balance" class="form-section">
+            <div class="form-card">
+                <h2>Balance del Mes</h2>
+                
+                <div class="balance-grid">
+                    <div class="balance-card income">
+                        <div class="balance-header">
+                            <h4>Ingresos Diciembre</h4>
+                            <span class="balance-icon">💰</span>
+                        </div>
+                        <div class="balance-amount">
+                            ₡ 2,845,620
+                        </div>
+                        <div class="balance-detail">
+                            <span>+15% vs Noviembre</span>
+                        </div>
+                    </div>
+                    
+                    <div class="balance-card expense">
+                        <div class="balance-header">
+                            <h4>Gastos Diciembre</h4>
+                            <span class="balance-icon">📊</span>
+                        </div>
+                        <div class="balance-amount">
+                            ₡ 1,956,340
+                        </div>
+                        <div class="balance-detail">
+                            <span>+8% vs Noviembre</span>
+                        </div>
+                    </div>
+                    
+                    <div class="balance-card net">
+                        <div class="balance-header">
+                            <h4>Utilidad Neta</h4>
+                            <span class="balance-icon">📈</span>
+                        </div>
+                        <div class="balance-amount">
+                            ₡ 889,280
+                        </div>
+                        <div class="balance-detail">
+                            <span>Margen: 31.2%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="balance-chart">
+                    <h4>Evolución Mensual</h4>
+                    <div class="chart-visual">
+                        <div class="chart-bar" style="height: 60%; background: #27ae60;">Sep</div>
+                        <div class="chart-bar" style="height: 70%; background: #27ae60;">Oct</div>
+                        <div class="chart-bar" style="height: 85%; background: #27ae60;">Nov</div>
+                        <div class="chart-bar" style="height: 100%; background: #27ae60;">Dic</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="control-impuestos" class="form-section">
+            <div class="form-card">
+                <h2>📋 Control de Impuestos (IVA)</h2>
+                
+                <div class="tax-control">
+                    <div class="tax-period">
+                        <h4>Período: Diciembre 2024</h4>
+                        <div class="tax-summary">
+                            <div class="tax-item">
+                                <strong>IVA Cobrado (13%):</strong>
+                                <span class="tax-amount">₡ 256,930</span>
+                            </div>
+                            <div class="tax-item">
+                                <strong>IVA Pagado:</strong>
+                                <span class="tax-amount">₡ 184,560</span>
+                            </div>
+                            <div class="tax-item total">
+                                <strong>IVA a Pagar:</strong>
+                                <span class="tax-amount">₡ 72,370</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tax-deadline warning-box">
+                        <span>⏰</span>
+                        <div>
+                            <strong>Próxima Declaración:</strong>
+                            <p>15 de Enero 2025</p>
+                            <p>Estado: <span class="status-tag warning">Pendiente</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="tax-documents">
+                        <h4>Documentos Requeridos</h4>
+                        <div class="documents-list">
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <span>Facturas de Compra</span>
+                            </div>
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <span>Facturas de Venta</span>
+                            </div>
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <span>Libro de Ventas</span>
+                            </div>
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <span>Libro de Compras</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Gestión &copy; 2024</p>
+        <p class="footer-info">Mes actual: Diciembre | Ventas: ₡2.84M | Utilidad: ₡889K</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

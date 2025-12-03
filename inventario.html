@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/inventario.css">
+</head>
+<body>
+    <header class="header">
+    <div class="logo">
+        <h1>Abastecedor MYD</h1>
+        <p>Modulo de inventario</p> 
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="contabilidad.html">Contabilidad</a></li>
+            <li><a href="inventario.html">Inventario</a></li>
+            <li><a href="pos.html">Punto de Venta</a></li>
+            <li><a href="proveedores.html">Proveedores</a></li>
+            <li><a href="crm.html">Clientes</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="trazabilidad.html">Trazabilidad</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="backup.html">Backup</a></li>
+        </ul>
+    </nav>
+    <div class="user-info">
+        <span>Administrador</span>
+        <button class="btn-logout">Cerrar sesión</button>
+    </div>
+</header>
+
+    <main class="module-container">
+        <h1 class="module-title">Inventario del Abastecedor</h1>
+        
+        <section id="categorias-productos" class="inventory-section">
+            <h2>📁 Categorías de Productos</h2>
+            
+            <div class="inventory-card">
+                <div class="categories-grid">
+                    <div class="category-card category-food">
+                        <div class="category-header">
+                            <span class="category-icon">🍚</span>
+                            <h4>Alimentos Básicos</h4>
+                        </div>
+                        <div class="category-stats">
+                            <p><strong>Productos:</strong> 45</p>
+                            <p><strong>Stock total:</strong> 1,245 unidades</p>
+                            <p><strong>Valor:</strong> ₡ 2.45M</p>
+                        </div>
+                        <div class="category-alert">
+                            <span class="alert-icon">⚠️</span>
+                            <span>3 productos con stock bajo</span>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card category-tools">
+                        <div class="category-header">
+                            <span class="category-icon">🛠️</span>
+                            <h4>Herramientas</h4>
+                        </div>
+                        <div class="category-stats">
+                            <p><strong>Productos:</strong> 28</p>
+                            <p><strong>Stock total:</strong> 384 unidades</p>
+                            <p><strong>Valor:</strong> ₡ 1.85M</p>
+                        </div>
+                        <div class="category-alert">
+                            <span class="alert-icon">⚠️</span>
+                            <span>2 productos con stock bajo</span>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card category-plumbing">
+                        <div class="category-header">
+                            <span class="category-icon">🚰</span>
+                            <h4>Tuberías y Accesorios</h4>
+                        </div>
+                        <div class="category-stats">
+                            <p><strong>Productos:</strong> 32</p>
+                            <p><strong>Stock total:</strong> 562 unidades</p>
+                            <p><strong>Valor:</strong> ₡ 1.25M</p>
+                        </div>
+                        <div class="category-alert">
+                            <span class="alert-icon">⚠️</span>
+                            <span>1 producto con stock bajo</span>
+                        </div>
+                    </div>
+                    
+                    <div class="category-card category-supplies">
+                        <div class="category-header">
+                            <span class="category-icon">🧴</span>
+                            <h4>Limpieza y Suministros</h4>
+                        </div>
+                        <div class="category-stats">
+                            <p><strong>Productos:</strong> 25</p>
+                            <p><strong>Stock total:</strong> 412 unidades</p>
+                            <p><strong>Valor:</strong> ₡ 850,000</p>
+                        </div>
+                        <div class="category-alert">
+                            <span class="alert-icon">✅</span>
+                            <span>Stock suficiente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos-destacados" class="inventory-section">
+            <h2>⭐ Productos Más Vendidos</h2>
+            
+            <div class="inventory-card">
+                <div class="top-products">
+                    <div class="product-ranking">
+                        <div class="rank-item">
+                            <span class="rank-number">1</span>
+                            <div class="product-info">
+                                <h5>Arroz 95% grano entero (5kg)</h5>
+                                <p class="product-category">Alimentos Básicos</p>
+                                <div class="product-metrics">
+                                    <span class="metric">📈 245 unidades/mes</span>
+                                    <span class="metric">💰 ₡ 3,250 c/u</span>
+                                </div>
+                            </div>
+                            <div class="product-stock stock-high">
+                                85 unidades
+                            </div>
+                        </div>
+                        
+                        <div class="rank-item">
+                            <span class="rank-number">2</span>
+                            <div class="product-info">
+                                <h5>Martillo de carpintero 16oz</h5>
+                                <p class="product-category">Herramientas</p>
+                                <div class="product-metrics">
+                                    <span class="metric">📈 42 unidades/mes</span>
+                                    <span class="metric">💰 ₡ 8,500 c/u</span>
+                                </div>
+                            </div>
+                            <div class="product-stock stock-medium">
+                                18 unidades
+                            </div>
+                        </div>
+                        
+                        <div class="rank-item">
+                            <span class="rank-number">3</span>
+                            <div class="product-info">
+                                <h5>Tubo PVC 1/2" (6m)</h5>
+                                <p class="product-category">Tuberías</p>
+                                <div class="product-metrics">
+                                    <span class="metric">📈 38 unidades/mes</span>
+                                    <span class="metric">💰 ₡ 4,200 c/u</span>
+                                </div>
+                            </div>
+                            <div class="product-stock stock-low">
+                                5 unidades
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stock-bajo" class="inventory-section">
+            <h2>⚠️ Productos con Stock Bajo</h2>
+            
+            <div class="inventory-card warning-card">
+                <div class="low-stock-alerts">
+                    <div class="alert-header">
+                        <h3>Productos que Requieren Reabastecimiento</h3>
+                        <span class="alert-count">6 productos</span>
+                    </div>
+                    
+                    <div class="low-stock-list">
+                        <div class="stock-item critical">
+                            <div class="product-details">
+                                <h5>Aceite vegetal (1L)</h5>
+                                <p class="product-category">Alimentos</p>
+                                <div class="stock-info">
+                                    <span class="current-stock">3 unidades</span>
+                                    <span class="min-stock">Mín: 15</span>
+                                </div>
+                            </div>
+                            <div class="stock-actions">
+                                <div class="btn-warning static-form">
+                                    📞 LLAMAR PROVEEDOR
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stock-item warning">
+                            <div class="product-details">
+                                <h5>Destornillador Phillips #2</h5>
+                                <p class="product-category">Herramientas</p>
+                                <div class="stock-info">
+                                    <span class="current-stock">6 unidades</span>
+                                    <span class="min-stock">Mín: 12</span>
+                                </div>
+                            </div>
+                            <div class="stock-actions">
+                                <div class="btn-warning static-form">
+                                    📋 AGREGAR A PEDIDO
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stock-item warning">
+                            <div class="product-details">
+                                <h5>Frijoles negros (1kg)</h5>
+                                <p class="product-category">Alimentos</p>
+                                <div class="stock-info">
+                                    <span class="current-stock">8 unidades</span>
+                                    <span class="min-stock">Mín: 20</span>
+                                </div>
+                            </div>
+                            <div class="stock-actions">
+                                <div class="btn-warning static-form">
+                                    📋 AGREGAR A PEDIDO
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reorder-suggestions">
+                    <h4>📋 Sugerencias de Pedido</h4>
+                    <div class="suggestions-list">
+                        <div class="suggestion-item">
+                            <span class="suggestion-icon">🍚</span>
+                            <div class="suggestion-details">
+                                <p><strong>Proveedor:</strong> Distribuidora de Alimentos S.A.</p>
+                                <p><strong>Productos:</strong> 5 items (alimentos básicos)</p>
+                                <p><strong>Costo estimado:</strong> ₡ 185,000</p>
+                            </div>
+                        </div>
+                        <div class="suggestion-item">
+                            <span class="suggestion-icon">🛠️</span>
+                            <div class="suggestion-details">
+                                <p><strong>Proveedor:</strong> Ferretería Central</p>
+                                <p><strong>Productos:</strong> 3 items (herramientas)</p>
+                                <p><strong>Costo estimado:</strong> ₡ 95,000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos-perecederos" class="inventory-section">
+            <h2>📅 Control de Productos Perecederos</h2>
+            
+            <div class="inventory-card">
+                <div class="perishable-control">
+                    <div class="perishable-header">
+                        <h3>Productos con Fecha de Caducidad</h3>
+                        <span class="badge warning">2 productos próximos a vencer</span>
+                    </div>
+                    
+                    <div class="perishable-products">
+                        <div class="product-card perishable">
+                            <div class="product-header">
+                                <h4>Leche UHT (1L)</h4>
+                                <span class="expiry-tag warning">Vence en 7 días</span>
+                            </div>
+                            <div class="product-details">
+                                <div class="detail-item">
+                                    <strong>Stock:</strong> 24 unidades
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Fecha caducidad:</strong> 22/12/2024
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Temperatura:</strong> Ambiente (sin refrigerar)
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Ventas semanales:</strong> 18 unidades
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <div class="action-suggestion">
+                                    <span class="action-icon">🏷️</span>
+                                    <span>Promoción sugerida: 10% descuento</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card perishable critical">
+                            <div class="product-header">
+                                <h4>Yogurt natural (500g)</h4>
+                                <span class="expiry-tag danger">Vence en 3 días</span>
+                            </div>
+                            <div class="product-details">
+                                <div class="detail-item">
+                                    <strong>Stock:</strong> 15 unidades
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Fecha caducidad:</strong> 18/12/2024
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Temperatura:</strong> Refrigeración (4°C)
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Ventas semanales:</strong> 12 unidades
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <div class="action-suggestion">
+                                    <span class="action-icon">🔥</span>
+                                    <span>Acción urgente: Promoción 25% descuento</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card perishable safe">
+                            <div class="product-header">
+                                <h4>Jamón de cerdo (250g)</h4>
+                                <span class="expiry-tag safe">Vence en 30 días</span>
+                            </div>
+                            <div class="product-details">
+                                <div class="detail-item">
+                                    <strong>Stock:</strong> 32 unidades
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Fecha caducidad:</strong> 15/01/2025
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Temperatura:</strong> Refrigeración (2°C)
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Ventas semanales:</strong> 25 unidades
+                                </div>
+                            </div>
+                            <div class="product-actions">
+                                <div class="action-suggestion">
+                                    <span class="action-icon">📊</span>
+                                    <span>Stock normal - Sin acciones requeridas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="perishable-policy info-box">
+                        <h4>📋 Política de Productos Perecederos</h4>
+                        <ul>
+                            <li><strong>30+ días:</strong> Stock normal - monitoreo semanal</li>
+                            <li><strong>15-30 días:</strong> Revisión diaria - considerar promociones</li>
+                            <li><strong>7-14 días:</strong> Promocionar activamente - hasta 15% descuento</li>
+                            <li><strong>1-7 días:</strong> Promoción urgente - hasta 30% descuento</li>
+                            <li><strong>Vencidos:</strong> Retiro inmediato del mostrador</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Sistema de Gestión &copy; 2024</p>
+        <p class="footer-info">Productos: 130 | Valor inventario: ₡6.4M | Alertas stock bajo: 6</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

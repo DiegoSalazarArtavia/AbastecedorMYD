@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proveedores - Abastecedor MYD</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/proveedores.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Abastecedor MYD</h1>
+            <p>Modulo de Proveedores</p>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="contabilidad.html">Contabilidad</a></li>
+                <li><a href="inventario.html">Inventario</a></li>
+                <li><a href="pos.html">Punto de Venta</a></li>
+                <li><a href="proveedores.html">Proveedores</a></li>
+                <li><a href="crm.html">Clientes</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="trazabilidad.html">Trazabilidad</a></li>
+                <li><a href="usuarios.html">Usuarios</a></li>
+                <li><a href="reportes.html">Reportes</a></li>
+                <li><a href="backup.html">Backup</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+            <span>Administrador</span>
+            <button class="btn-logout">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main class="module-container">
+        <h1 class="module-title">Gestión de Proveedores</h1>
+
+        <section id="proveedores-activos" class="suppliers-section">
+            <h2>🤝 Proveedores Activos</h2>
+
+            <div class="suppliers-card">
+                <div class="suppliers-grid">
+                    <div class="supplier-card">
+                        <div class="supplier-header">
+                            <span class="supplier-icon">🍚</span>
+                            <h4>Distribuidora de Alimentos S.A.</h4>
+                        </div>
+                        <div class="supplier-info">
+                            <p><strong>Contacto:</strong> Juan Carlos Rojas</p>
+                            <p><strong>Teléfono:</strong> 2222-1111</p>
+                            <p><strong>Email:</strong> ventas@dasa.com</p>
+                            <p><strong>Productos:</strong> Alimentos básicos</p>
+                        </div>
+                        <div class="supplier-stats">
+                            <div class="stat-item">
+                                <strong>Compras mes:</strong>
+                                <span>₡ 450,000</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Crédito:</strong>
+                                <span>15 días</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Estado:</strong>
+                                <span class="status-tag success">Activo</span>
+                            </div>
+                        </div>
+                        <div class="supplier-actions">
+                            <div class="btn-secondary static-form">
+                                📞 Contactar
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="supplier-card">
+                        <div class="supplier-header">
+                            <span class="supplier-icon">🛠️</span>
+                            <h4>Ferretería Central</h4>
+                        </div>
+                        <div class="supplier-info">
+                            <p><strong>Contacto:</strong> María Fernández</p>
+                            <p><strong>Teléfono:</strong> 2333-4444</p>
+                            <p><strong>Email:</strong> mfernandez@ferreteria.com</p>
+                            <p><strong>Productos:</strong> Herramientas, materiales</p>
+                        </div>
+                        <div class="supplier-stats">
+                            <div class="stat-item">
+                                <strong>Compras mes:</strong>
+                                <span>₡ 280,000</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Crédito:</strong>
+                                <span>30 días</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Estado:</strong>
+                                <span class="status-tag success">Activo</span>
+                            </div>
+                        </div>
+                        <div class="supplier-actions">
+                            <div class="btn-secondary static-form">
+                                📞 Contactar
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="supplier-card">
+                        <div class="supplier-header">
+                            <span class="supplier-icon">🚰</span>
+                            <h4>Tuberías del Sur S.A.</h4>
+                        </div>
+                        <div class="supplier-info">
+                            <p><strong>Contacto:</strong> Carlos Méndez</p>
+                            <p><strong>Teléfono:</strong> 2444-5555</p>
+                            <p><strong>Email:</strong> cmendez@tuberias.com</p>
+                            <p><strong>Productos:</strong> Tuberías, accesorios</p>
+                        </div>
+                        <div class="supplier-stats">
+                            <div class="stat-item">
+                                <strong>Compras mes:</strong>
+                                <span>₡ 195,000</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Crédito:</strong>
+                                <span>7 días</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Estado:</strong>
+                                <span class="status-tag warning">Evaluación</span>
+                            </div>
+                        </div>
+                        <div class="supplier-actions">
+                            <div class="btn-secondary static-form">
+                                📞 Contactar
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pedidos-proveedores" class="suppliers-section">
+            <h2>📦 Pedidos a Proveedores</h2>
+
+            <div class="suppliers-card">
+                <div class="orders-controls">
+                    <div class="section-tabs">
+                        <div class="tab-btn active">Pedidos Pendientes</div>
+                        <div class="tab-btn">Historial</div>
+                        <div class="tab-btn">Plantillas</div>
+                    </div>
+
+                    <div class="new-order-btn">
+                        <div class="btn-primary static-form">
+                            + Nuevo Pedido
+                        </div>
+                    </div>
+                </div>
+
+                <div class="orders-list">
+                    <div class="order-card urgent">
+                        <div class="order-header">
+                            <h4>Pedido #P-2024-012</h4>
+                            <span class="order-status urgent">Urgente</span>
+                        </div>
+                        <div class="order-details">
+                            <div class="detail-group">
+                                <p><strong>Proveedor:</strong> Distribuidora de Alimentos S.A.</p>
+                                <p><strong>Fecha pedido:</strong> 14/12/2024</p>
+                                <p><strong>Entrega estimada:</strong> 16/12/2024</p>
+                            </div>
+                            <div class="detail-group">
+                                <p><strong>Productos:</strong> 6 items</p>
+                                <p><strong>Total:</strong> ₡ 185,000</p>
+                                <p><strong>Motivo:</strong> Stock bajo crítico</p>
+                            </div>
+                        </div>
+                        <div class="order-items">
+                            <h5>Productos Solicitados:</h5>
+                            <div class="items-list">
+                                <div class="item-row">
+                                    <span class="item-name">Aceite vegetal 1L</span>
+                                    <span class="item-qty">30 unidades</span>
+                                    <span class="item-price">₡ 2,850 c/u</span>
+                                </div>
+                                <div class="item-row">
+                                    <span class="item-name">Frijoles negros 1kg</span>
+                                    <span class="item-qty">25 unidades</span>
+                                    <span class="item-price">₡ 2,150 c/u</span>
+                                </div>
+                                <div class="item-row">
+                                    <span class="item-name">Arroz 95% 5kg</span>
+                                    <span class="item-qty">20 unidades</span>
+                                    <span class="item-price">₡ 3,250 c/u</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-actions">
+                            <div class="btn-warning static-form">
+                                📞 Confirmar Pedido
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-card">
+                        <div class="order-header">
+                            <h4>Pedido #P-2024-011</h4>
+                            <span class="order-status">Programado</span>
+                        </div>
+                        <div class="order-details">
+                            <div class="detail-group">
+                                <p><strong>Proveedor:</strong> Ferretería Central</p>
+                                <p><strong>Fecha pedido:</strong> 13/12/2024</p>
+                                <p><strong>Entrega estimada:</strong> 17/12/2024</p>
+                            </div>
+                            <div class="detail-group">
+                                <p><strong>Productos:</strong> 3 items</p>
+                                <p><strong>Total:</strong> ₡ 95,000</p>
+                                <p><strong>Motivo:</strong> Reposición normal</p>
+                            </div>
+                        </div>
+                        <div class="order-items">
+                            <h5>Productos Solicitados:</h5>
+                            <div class="items-list">
+                                <div class="item-row">
+                                    <span class="item-name">Destornillador Phillips #2</span>
+                                    <span class="item-qty">15 unidades</span>
+                                    <span class="item-price">₡ 3,500 c/u</span>
+                                </div>
+                                <div class="item-row">
+                                    <span class="item-name">Martillo 16oz</span>
+                                    <span class="item-qty">10 unidades</span>
+                                    <span class="item-price">₡ 8,500 c/u</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-actions">
+                            <div class="btn-secondary static-form">
+                                ✏️ Editar Pedido
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reorder-templates">
+                    <h4>📋 Plantillas de Pedido</h4>
+                    <div class="templates-grid">
+                        <div class="template-card">
+                            <div class="template-header">
+                                <h5>Pedido Semanal Alimentos</h5>
+                                <span class="template-frequency">Semanal</span>
+                            </div>
+                            <div class="template-details">
+                                <p><strong>Proveedor:</strong> Distribuidora de Alimentos</p>
+                                <p><strong>Productos:</strong> 8 items básicos</p>
+                                <p><strong>Valor promedio:</strong> ₡ 120,000</p>
+                            </div>
+                            <div class="template-actions">
+                                <div class="btn-secondary static-form">
+                                    Usar Plantilla
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="template-card">
+                            <div class="template-header">
+                                <h5>Pedido Quincenal Herramientas</h5>
+                                <span class="template-frequency">Quincenal</span>
+                            </div>
+                            <div class="template-details">
+                                <p><strong>Proveedor:</strong> Ferretería Central</p>
+                                <p><strong>Productos:</strong> 5 items herramientas</p>
+                                <p><strong>Valor promedio:</strong> ₡ 85,000</p>
+                            </div>
+                            <div class="template-actions">
+                                <div class="btn-secondary static-form">
+                                    Usar Plantilla
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="template-card">
+                            <div class="template-header">
+                                <h5>Pedido Mensual Tuberías</h5>
+                                <span class="template-frequency">Mensual</span>
+                            </div>
+                            <div class="template-details">
+                                <p><strong>Proveedor:</strong> Tuberías del Sur</p>
+                                <p><strong>Productos:</strong> 4 items tuberías</p>
+                                <p><strong>Valor promedio:</strong> ₡ 65,000</p>
+                            </div>
+                            <div class="template-actions">
+                                <div class="btn-secondary static-form">
+                                    Usar Plantilla
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="evaluacion-proveedores" class="suppliers-section">
+            <h2>📊 Evaluación de Proveedores</h2>
+
+            <div class="suppliers-card">
+                <div class="evaluation-criteria">
+                    <h4>Criterios de Evaluación</h4>
+                    <div class="criteria-grid">
+                        <div class="criterion-card">
+                            <div class="criterion-header">
+                                <span class="criterion-icon">⏰</span>
+                                <h5>Puntualidad</h5>
+                            </div>
+                            <div class="criterion-stats">
+                                <div class="stat-bar">
+                                    <div class="bar-fill" style="width: 85%"></div>
+                                </div>
+                                <div class="stat-value">85%</div>
+                            </div>
+                            <div class="criterion-detail">
+                                <p>Tiempo promedio entrega: 2.3 días</p>
+                            </div>
+                        </div>
+
+                        <div class="criterion-card">
+                            <div class="criterion-header">
+                                <span class="criterion-icon">💰</span>
+                                <h5>Precios</h5>
+                            </div>
+                            <div class="criterion-stats">
+                                <div class="stat-bar">
+                                    <div class="bar-fill" style="width: 78%"></div>
+                                </div>
+                                <div class="stat-value">78%</div>
+                            </div>
+                            <div class="criterion-detail">
+                                <p>Competitivos vs mercado</p>
+                            </div>
+                        </div>
+
+                        <div class="criterion-card">
+                            <div class="criterion-header">
+                                <span class="criterion-icon">⭐</span>
+                                <h5>Calidad</h5>
+                            </div>
+                            <div class="criterion-stats">
+                                <div class="stat-bar">
+                                    <div class="bar-fill" style="width: 92%"></div>
+                                </div>
+                                <div class="stat-value">92%</div>
+                            </div>
+                            <div class="criterion-detail">
+                                <p>Productos sin defectos</p>
+                            </div>
+                        </div>
+
+                        <div class="criterion-card">
+                            <div class="criterion-header">
+                                <span class="criterion-icon">💬</span>
+                                <h5>Atención</h5>
+                            </div>
+                            <div class="criterion-stats">
+                                <div class="stat-bar">
+                                    <div class="bar-fill" style="width: 88%"></div>
+                                </div>
+                                <div class="stat-value">88%</div>
+                            </div>
+                            <div class="criterion-detail">
+                                <p>Respuesta < 24 horas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="supplier-ranking">
+                    <h4>Ranking de Proveedores</h4>
+                    <div class="ranking-table">
+                        <div class="ranking-row header">
+                            <div class="rank">#</div>
+                            <div class="supplier-name">Proveedor</div>
+                            <div class="supplier-score">Puntuación</div>
+                            <div class="supplier-status">Estado</div>
+                        </div>
+                        <div class="ranking-row">
+                            <div class="rank">1</div>
+                            <div class="supplier-name">Distribuidora de Alimentos S.A.</div>
+                            <div class="supplier-score">
+                                <div class="score-value">4.5</div>
+                                <div class="score-stars">★★★★★</div>
+                            </div>
+                            <div class="supplier-status">
+                                <span class="status-tag success">Recomendado</span>
+                            </div>
+                        </div>
+                        <div class="ranking-row">
+                            <div class="rank">2</div>
+                            <div class="supplier-name">Ferretería Central</div>
+                            <div class="supplier-score">
+                                <div class="score-value">4.2</div>
+                                <div class="score-stars">★★★★☆</div>
+                            </div>
+                            <div class="supplier-status">
+                                <span class="status-tag success">Aceptable</span>
+                            </div>
+                        </div>
+                        <div class="ranking-row">
+                            <div class="rank">3</div>
+                            <div class="supplier-name">Tuberías del Sur S.A.</div>
+                            <div class="supplier-score">
+                                <div class="score-value">3.8</div>
+                                <div class="score-stars">★★★★☆</div>
+                            </div>
+                            <div class="supplier-status">
+                                <span class="status-tag warning">En evaluación</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Abastecedor MYD - Gestión de Proveedores &copy; 2024</p>
+        <p class="footer-info">Proveedores activos: 8 | Pedidos pendientes: 2 | Evaluación promedio: 4.2/5</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
